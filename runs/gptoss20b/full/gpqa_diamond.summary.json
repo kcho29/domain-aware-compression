@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "openai/gpt-oss-20b",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 66.28787878787878,
+  "mean_tokens": 3828.790404040404,
+  "truncated_frac": 0.0012626262626262627,
+  "batch_gen_seconds": 654.6547079086304,
+  "batch_output_tok_per_s": 4632.0632287016715,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

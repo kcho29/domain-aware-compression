@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k48",
+  "model": "/dev/shm/easyep-dsv2lite-10012160/code_easyep_k48",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 29.18287937743191,
+  "mean_tokens": 312.31517509727627,
+  "truncated_frac": 0.011673151750972763,
+  "batch_gen_seconds": 60.54161739349365,
+  "batch_output_tok_per_s": 2165.369966050637,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

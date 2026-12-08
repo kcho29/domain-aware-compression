@@ -1,0 +1,21 @@
+{
+  "tag": "full_q4",
+  "model": "/dev/shm/easyep-9598925/full_q4",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 62.62626262626263,
+  "mean_tokens": 7614.14898989899,
+  "truncated_frac": 0.0025252525252525255,
+  "batch_gen_seconds": 35837.6085460186,
+  "batch_output_tok_per_s": 717.2604993157586,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25",
+    "gpqa_diamond",
+    "medqa_test",
+    "math500",
+    "gsm8k"
+  ]
+}

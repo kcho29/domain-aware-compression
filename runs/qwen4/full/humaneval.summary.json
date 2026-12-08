@@ -1,0 +1,16 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 94.51219512195121,
+  "mean_tokens": 1155.6768292682927,
+  "truncated_frac": 0.006097560975609756,
+  "batch_gen_seconds": 526.8064432144165,
+  "batch_output_tok_per_s": 1245.7098967806269,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

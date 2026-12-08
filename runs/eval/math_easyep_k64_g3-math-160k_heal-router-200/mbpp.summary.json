@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k64_g3-math-160k_heal-router-200",
+  "model": "/dev/shm/easyep-code-10012151/math_easyep_k64_g3-math-160k_heal-router-200",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 0.0,
+  "mean_tokens": 7490.466926070039,
+  "truncated_frac": 0.36964980544747084,
+  "batch_gen_seconds": 2106.3862817287445,
+  "batch_output_tok_per_s": 1340.2432519086963,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

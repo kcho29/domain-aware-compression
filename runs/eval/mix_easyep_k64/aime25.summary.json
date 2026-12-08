@@ -1,0 +1,17 @@
+{
+  "tag": "mix_easyep_k64",
+  "model": "/dev/shm/easyep-8785145/mix_easyep_k64",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 59.583333333333336,
+  "mean_tokens": 20710.979166666668,
+  "truncated_frac": 0.32916666666666666,
+  "batch_gen_seconds": 24009.77746963501,
+  "batch_output_tok_per_s": 613.5870696274285,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k64_g3-code-160k_heal-router-200",
+  "model": "/jobtmp/kcho29/easyep235-code-k64-10152939/code_easyep_k64_g3-code-160k_heal-router-200.healed",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 75.87548638132296,
+  "mean_tokens": 5181.400778210117,
+  "truncated_frac": 0.04669260700389105,
+  "batch_gen_seconds": 3060.753688812256,
+  "batch_output_tok_per_s": 764.5662597920805,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

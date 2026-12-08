@@ -1,0 +1,40 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen3-30B-A3B",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "tp": 1,
+  "results": [
+    {
+      "batch_size": 1,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 256,
+      "seconds": 1.104,
+      "tok_per_s": 231.8
+    },
+    {
+      "batch_size": 8,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 2048,
+      "seconds": 5.184,
+      "tok_per_s": 395.0
+    },
+    {
+      "batch_size": 32,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 8192,
+      "seconds": 5.652,
+      "tok_per_s": 1449.3
+    },
+    {
+      "batch_size": 64,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 16384,
+      "seconds": 6.9,
+      "tok_per_s": 2374.5
+    }
+  ]
+}

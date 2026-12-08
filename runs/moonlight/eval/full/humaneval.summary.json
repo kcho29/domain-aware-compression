@@ -1,0 +1,18 @@
+{
+  "tag": "full",
+  "model": "moonshotai/Moonlight-16B-A3B-Instruct",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 74.39024390243902,
+  "mean_tokens": 284.75,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 101.44587755203247,
+  "batch_output_tok_per_s": 7912.228859061396,
+  "batch_benches": [
+    "gsm8k",
+    "math500",
+    "humaneval",
+    "mbpp"
+  ]
+}

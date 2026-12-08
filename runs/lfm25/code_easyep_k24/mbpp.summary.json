@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k24",
+  "model": "/dev/shm/easyep-lfm25-code-10111808/code_easyep_k24",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 76.26459143968872,
+  "mean_tokens": 1738.9922178988327,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 301.99815702438354,
+  "batch_output_tok_per_s": 2556.336792272767,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k6_g2-math-160k_heal-router+attn+scales+norms-250",
+  "model": "/dev/shm/easyep-mixtral-10017312/math_easyep_k6_g2-math-160k_heal-router+attn+scales+norms-250",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 57.24033358605004,
+  "mean_tokens": 255.6467020470053,
+  "truncated_frac": 0.0037907505686125853,
+  "batch_gen_seconds": 188.36394929885864,
+  "batch_output_tok_per_s": 3733.0444738358474,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

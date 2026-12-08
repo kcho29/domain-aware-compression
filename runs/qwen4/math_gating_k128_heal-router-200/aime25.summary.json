@@ -1,0 +1,17 @@
+{
+  "tag": "math_gating_k128_heal-router-200",
+  "model": "/dev/shm/easyep-qwen4-10105795/math_gating_k128_heal-router-200.healed",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 91.66666666666666,
+  "mean_tokens": 8998.55,
+  "truncated_frac": 0.075,
+  "batch_gen_seconds": 2016.9811766147614,
+  "batch_output_tok_per_s": 3510.9380702726057,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

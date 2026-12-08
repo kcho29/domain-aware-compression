@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k16",
+  "model": "/dev/shm/easyep-gptoss20b-math-10111287/math_easyep_k16",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 51.66666666666667,
+  "mean_tokens": 17669.675,
+  "truncated_frac": 0.225,
+  "batch_gen_seconds": 1271.5029487609863,
+  "batch_output_tok_per_s": 3901.0990928754945,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

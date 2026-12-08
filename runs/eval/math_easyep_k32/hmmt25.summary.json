@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k32",
+  "model": "/dev/shm/easyep-8602944/math_easyep_k32",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 0.4166666666666667,
+  "mean_tokens": 32636.833333333332,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 35936.40213680267,
+  "batch_output_tok_per_s": 653.3539977268572,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

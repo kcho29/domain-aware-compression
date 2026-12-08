@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k16_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_easyep_k16_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 0.8,
+  "mean_tokens": 513.664,
+  "truncated_frac": 0.03,
+  "batch_gen_seconds": 125.77639412879944,
+  "batch_output_tok_per_s": 8288.224568852573,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

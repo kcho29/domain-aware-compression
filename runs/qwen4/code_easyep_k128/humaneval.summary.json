@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k128",
+  "model": "/dev/shm/easyep-qwen4-code-10110095/code_easyep_k128",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 95.1219512195122,
+  "mean_tokens": 966.2560975609756,
+  "truncated_frac": 0.012195121951219513,
+  "batch_gen_seconds": 595.0182046890259,
+  "batch_output_tok_per_s": 1203.6337617170873,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

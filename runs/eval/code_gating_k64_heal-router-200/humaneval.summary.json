@@ -1,0 +1,16 @@
+{
+  "tag": "code_gating_k64_heal-router-200",
+  "model": "/dev/shm/easyep-code-10011116/code_gating_k64_heal-router-200",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 81.70731707317073,
+  "mean_tokens": 4584.841463414634,
+  "truncated_frac": 0.10975609756097561,
+  "batch_gen_seconds": 885.2721920013428,
+  "batch_output_tok_per_s": 1959.9147196497145,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

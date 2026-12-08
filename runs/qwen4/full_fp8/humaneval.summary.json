@@ -1,0 +1,16 @@
+{
+  "tag": "full_fp8",
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 93.90243902439023,
+  "mean_tokens": 965.5243902439024,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 366.9523594379425,
+  "batch_output_tok_per_s": 1526.2171930378695,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

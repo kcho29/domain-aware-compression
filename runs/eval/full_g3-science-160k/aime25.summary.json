@@ -1,0 +1,19 @@
+{
+  "tag": "full_g3-science-160k",
+  "model": "/dev/shm/easyep-9739450/full_g3-science-160k",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 65.0,
+  "mean_tokens": 17874.970833333333,
+  "truncated_frac": 0.10416666666666667,
+  "batch_gen_seconds": 11488.192784070969,
+  "batch_output_tok_per_s": 1855.1651596194472,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25",
+    "gpqa_diamond",
+    "medqa_test"
+  ]
+}

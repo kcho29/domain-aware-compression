@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k64_heal-router-200",
+  "model": "/dev/shm/easyep-9959935/math_easyep_k64_heal-router-200",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 50.63131313131313,
+  "mean_tokens": 8315.121212121212,
+  "truncated_frac": 0.03787878787878788,
+  "batch_gen_seconds": 8437.464547634125,
+  "batch_output_tok_per_s": 1839.0435790750607,
+  "batch_benches": [
+    "gpqa_diamond",
+    "medqa_test"
+  ]
+}

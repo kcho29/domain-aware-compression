@@ -1,0 +1,16 @@
+{
+  "tag": "full_g2-math-160k_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe_bits-9886421/full_g2-math-160k_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 5.0,
+  "mean_tokens": 875.144,
+  "truncated_frac": 0.02,
+  "batch_gen_seconds": 89.7050952911377,
+  "batch_output_tok_per_s": 9395.53095913456,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

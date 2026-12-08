@@ -1,0 +1,15 @@
+{
+  "tag": "calib_math",
+  "model": "Qwen/Qwen3-235B-A22B",
+  "bench": "aime23",
+  "n": 1,
+  "num_problems": 25,
+  "pass@1": 92.0,
+  "mean_tokens": 14073.28,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 1035.8261036872864,
+  "batch_output_tok_per_s": 339.6631912900868,
+  "batch_benches": [
+    "aime23"
+  ]
+}

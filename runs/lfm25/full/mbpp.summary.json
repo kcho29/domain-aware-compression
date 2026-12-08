@@ -1,0 +1,16 @@
+{
+  "tag": "full",
+  "model": "LiquidAI/LFM2.5-8B-A1B",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 75.09727626459144,
+  "mean_tokens": 1448.988326848249,
+  "truncated_frac": 0.007782101167315175,
+  "batch_gen_seconds": 294.8252999782562,
+  "batch_output_tok_per_s": 2031.8439429865075,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

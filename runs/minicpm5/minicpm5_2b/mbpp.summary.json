@@ -1,0 +1,16 @@
+{
+  "tag": "minicpm5_2b",
+  "model": "openbmb/MiniCPM5-2B",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 61.08949416342413,
+  "mean_tokens": 11063.548638132295,
+  "truncated_frac": 0.29571984435797666,
+  "batch_gen_seconds": 2308.7810611724854,
+  "batch_output_tok_per_s": 2010.9563778395614,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

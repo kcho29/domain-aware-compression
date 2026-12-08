@@ -1,0 +1,16 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen3-30B-A3B",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 97.0,
+  "mean_tokens": 5055.34,
+  "truncated_frac": 0.002,
+  "batch_gen_seconds": 845.8808574676514,
+  "batch_output_tok_per_s": 5791.645427071687,
+  "batch_benches": [
+    "math500",
+    "gsm8k"
+  ]
+}

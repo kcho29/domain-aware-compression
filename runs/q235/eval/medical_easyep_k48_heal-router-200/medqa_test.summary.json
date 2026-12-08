@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k48_heal-router-200",
+  "model": "/dev/shm/easyep235-9959861/medical_easyep_k48_heal-router-200",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 90.41633935585232,
+  "mean_tokens": 2292.8146111547526,
+  "truncated_frac": 0.0054988216810683424,
+  "batch_gen_seconds": 1826.5460360050201,
+  "batch_output_tok_per_s": 1597.9630091250424,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

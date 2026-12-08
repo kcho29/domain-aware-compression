@@ -1,0 +1,15 @@
+{
+  "tag": "mix_easyep_k64",
+  "model": "/dev/shm/easyep-8785146/mix_easyep_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 62.5,
+  "mean_tokens": 7616.420454545455,
+  "truncated_frac": 0.05176767676767677,
+  "batch_gen_seconds": 5718.882086515427,
+  "batch_output_tok_per_s": 1054.7874407523384,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

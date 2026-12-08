@@ -1,0 +1,15 @@
+{
+  "tag": "full_g2-medical-57k",
+  "model": "/dev/shm/easyep-9739455/full_g2-medical-57k",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 63.079340141398276,
+  "mean_tokens": 4154.150039277298,
+  "truncated_frac": 0.019638648860958365,
+  "batch_gen_seconds": 1160.8872742652893,
+  "batch_output_tok_per_s": 4555.337212518636,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

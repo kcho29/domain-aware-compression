@@ -1,0 +1,16 @@
+{
+  "tag": "code_gating_k32_heal-router-200",
+  "model": "/dev/shm/easyep-dsv2lite-10012160/code_gating_k32_heal-router-200",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 23.170731707317074,
+  "mean_tokens": 366.8719512195122,
+  "truncated_frac": 0.036585365853658534,
+  "batch_gen_seconds": 60.562931537628174,
+  "batch_output_tok_per_s": 2865.3500680062375,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

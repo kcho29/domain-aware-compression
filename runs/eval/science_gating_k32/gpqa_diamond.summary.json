@@ -1,0 +1,15 @@
+{
+  "tag": "science_gating_k32",
+  "model": "/dev/shm/easyep-8426371/science_gating_k32",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 0.0,
+  "mean_tokens": 32518.530303030304,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 42149.056077718735,
+  "batch_output_tok_per_s": 611.0380254426315,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

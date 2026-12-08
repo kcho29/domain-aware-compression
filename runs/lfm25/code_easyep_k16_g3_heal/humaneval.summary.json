@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k16_g3_heal",
+  "model": "/dev/shm/easyep-lfm25-code-10110923/code_easyep_k16_g3_heal.healed",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 51.21951219512195,
+  "mean_tokens": 3332.493902439024,
+  "truncated_frac": 0.03048780487804878,
+  "batch_gen_seconds": 331.22628116607666,
+  "batch_output_tok_per_s": 3959.471438627855,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "tag": "full",
+  "model": "openai/gpt-oss-20b",
+  "bench": "aime24",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 72.5,
+  "mean_tokens": 9819.066666666668,
+  "truncated_frac": 0.075,
+  "batch_gen_seconds": 1002.7323009967804,
+  "batch_output_tok_per_s": 3773.718066365701,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

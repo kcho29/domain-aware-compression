@@ -1,0 +1,18 @@
+{
+  "tag": "full",
+  "model": "deepseek-ai/DeepSeek-V2-Lite-Chat",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 69.59818043972706,
+  "mean_tokens": 275.66034874905233,
+  "truncated_frac": 0.001516300227445034,
+  "batch_gen_seconds": 111.9992618560791,
+  "batch_output_tok_per_s": 6489.0606237558195,
+  "batch_benches": [
+    "gsm8k",
+    "math500",
+    "humaneval",
+    "mbpp"
+  ]
+}

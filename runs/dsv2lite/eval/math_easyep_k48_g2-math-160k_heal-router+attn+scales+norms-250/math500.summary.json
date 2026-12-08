@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k48_g2-math-160k_heal-router+attn+scales+norms-250",
+  "model": "/dev/shm/easyep-dsv2lite-10012159/math_easyep_k48_g2-math-160k_heal-router+attn+scales+norms-250",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 4.3999999999999995,
+  "mean_tokens": 1534.64,
+  "truncated_frac": 0.28,
+  "batch_gen_seconds": 154.3233141899109,
+  "batch_output_tok_per_s": 7753.825183714394,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k32_heal-router-200",
+  "model": "/dev/shm/easyep-moonlight-10012155/math_easyep_k32_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 59.4,
+  "mean_tokens": 613.208,
+  "truncated_frac": 0.03,
+  "batch_gen_seconds": 92.43187093734741,
+  "batch_output_tok_per_s": 7501.092350169595,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "full_q3",
+  "model": "/dev/shm/easyep-9599057/full_q3",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 96.43669446550417,
+  "mean_tokens": 2046.8862774829415,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 939.0118067264557,
+  "batch_output_tok_per_s": 5626.264720161323,
+  "batch_benches": [
+    "math500",
+    "gsm8k"
+  ]
+}

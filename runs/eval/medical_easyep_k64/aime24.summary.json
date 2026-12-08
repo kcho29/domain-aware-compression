@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k64",
+  "model": "/dev/shm/easyep-9599099/medical_easyep_k64",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 3.75,
+  "mean_tokens": 20032.070833333335,
+  "truncated_frac": 0.2875,
+  "batch_gen_seconds": 3164.6496815681458,
+  "batch_output_tok_per_s": 1519.1877407478771,
+  "batch_benches": [
+    "aime24"
+  ]
+}

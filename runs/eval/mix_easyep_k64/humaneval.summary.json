@@ -1,0 +1,16 @@
+{
+  "tag": "mix_easyep_k64",
+  "model": "/dev/shm/easyep-code-10011116/mix_easyep_k64",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 0.6097560975609756,
+  "mean_tokens": 9401.707317073171,
+  "truncated_frac": 0.5182926829268293,
+  "batch_gen_seconds": 4149.169689416885,
+  "batch_output_tok_per_s": 1157.7388633327007,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

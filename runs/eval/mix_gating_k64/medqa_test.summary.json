@@ -1,0 +1,15 @@
+{
+  "tag": "mix_gating_k64",
+  "model": "/dev/shm/easyep-8785150/mix_gating_k64",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 77.4548311076198,
+  "mean_tokens": 23364.381775333855,
+  "truncated_frac": 0.7085624509033779,
+  "batch_gen_seconds": 42046.13600564003,
+  "batch_output_tok_per_s": 707.3862386786344,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "bench": "aime24",
+  "model": "Qwen/Qwen3-30B-A3B",
+  "max_len": 8192,
+  "configs": [
+   "full_q8",
+   "full_q4",
+   "full_q3",
+   "full_q2",
+   "math_easyep_k64_q8",
+   "math_easyep_k64_q4",
+   "math_easyep_k64_q3",
+   "math_easyep_k64_q2",
+   "math_easyep_k96_q4",
+   "math_easyep_k96_q3",
+   "math_easyep_k80_q4",
+   "math_easyep_k80_q3",
+   "math_easyep_k48_q8",
+   "math_easyep_k48_q4"
+  ],
+  "ids": [
+   "aime2024-60",
+   "aime2024-61",
+   "aime2024-62",
+   "aime2024-63",
+   "aime2024-64",
+   "aime2024-65",
+   "aime2024-66",
+   "aime2024-67",
+   "aime2024-68",
+   "aime2024-69",
+   "aime2024-70",
+   "aime2024-71",
+   "aime2024-72",
+   "aime2024-73",
+   "aime2024-74",
+   "aime2024-75",
+   "aime2024-76",
+   "aime2024-77",
+   "aime2024-78",
+   "aime2024-79",
+   "aime2024-80",
+   "aime2024-81",
+   "aime2024-82",
+   "aime2024-83",
+   "aime2024-84",
+   "aime2024-85",
+   "aime2024-86",
+   "aime2024-87",
+   "aime2024-88",
+   "aime2024-89"
+  ],
+  "correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "finish": [
+   "stop",
+   "stop",
+   "length",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "length",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop"
+  ]
+ },
+ "summary": {
+  "full_q8": {
+   "tv_raw": 0.009058697149157524,
+   "kl_raw": 0.0016548347193747759,
+   "tv_samp": 0.009454237297177315,
+   "top1": 0.9903993010520935
+  },
+  "full_q4": {
+   "tv_raw": 0.025636272504925728,
+   "kl_raw": 0.011896840296685696,
+   "tv_samp": 0.026889430359005928,
+   "top1": 0.9721086025238037
+  },
+  "full_q3": {
+   "tv_raw": 0.049498286098241806,
+   "kl_raw": 0.04159829765558243,
+   "tv_samp": 0.05154569447040558,
+   "top1": 0.9468223452568054
+  },
+  "full_q2": {
+   "tv_raw": 0.15672260522842407,
+   "kl_raw": 0.3240439295768738,
+   "tv_samp": 0.15739113092422485,
+   "top1": 0.8406029343605042
+  },
+  "math_easyep_k64_q8": {
+   "tv_raw": 0.04857606813311577,
+   "kl_raw": 0.05140325799584389,
+   "tv_samp": 0.04961738735437393,
+   "top1": 0.949373185634613
+  },
+  "math_easyep_k64_q4": {
+   "tv_raw": 0.043882377445697784,
+   "kl_raw": 0.04588543251156807,
+   "tv_samp": 0.0443972684442997,
+   "top1": 0.9551408290863037
+  },
+  "math_easyep_k64_q3": {
+   "tv_raw": 0.06376387923955917,
+   "kl_raw": 0.07741764932870865,
+   "tv_samp": 0.06615622341632843,
+   "top1": 0.9322378039360046
+  },
+  "math_easyep_k64_q2": {
+   "tv_raw": 0.15938444435596466,
+   "kl_raw": 0.3549695312976837,
+   "tv_samp": 0.16043393313884735,
+   "top1": 0.8384825587272644
+  },
+  "math_easyep_k96_q4": {
+   "tv_raw": 0.02811203896999359,
+   "kl_raw": 0.014593387022614479,
+   "tv_samp": 0.029371432960033417,
+   "top1": 0.969630241394043
+  },
+  "math_easyep_k96_q3": {
+   "tv_raw": 0.05043845251202583,
+   "kl_raw": 0.044343139976263046,
+   "tv_samp": 0.05261094868183136,
+   "top1": 0.9456624388694763
+  },
+  "math_easyep_k80_q4": {
+   "tv_raw": 0.033231355249881744,
+   "kl_raw": 0.023700183257460594,
+   "tv_samp": 0.034156523644924164,
+   "top1": 0.9650768041610718
+  },
+  "math_easyep_k80_q3": {
+   "tv_raw": 0.05349273607134819,
+   "kl_raw": 0.05325385928153992,
+   "tv_samp": 0.055913519114255905,
+   "top1": 0.9424048662185669
+  },
+  "math_easyep_k48_q8": {
+   "tv_raw": 0.07058174163103104,
+   "kl_raw": 0.08701836317777634,
+   "tv_samp": 0.07176394760608673,
+   "top1": 0.9268824458122253
+  },
+  "math_easyep_k48_q4": {
+   "tv_raw": 0.0701688751578331,
+   "kl_raw": 0.0863397940993309,
+   "tv_samp": 0.07152552902698517,
+   "top1": 0.927031934261322
+  }
+ }
+}

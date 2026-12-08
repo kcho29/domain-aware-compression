@@ -1,0 +1,16 @@
+{
+  "tag": "math_frequency_k32_heal-router-200",
+  "model": "/dev/shm/easyep-dsv2lite-10012160/math_frequency_k32_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 6.6000000000000005,
+  "mean_tokens": 1168.852,
+  "truncated_frac": 0.156,
+  "batch_gen_seconds": 129.6249918937683,
+  "batch_output_tok_per_s": 8677.516453939896,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

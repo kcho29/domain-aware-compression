@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k48_g3-math-160k_heal-router-200",
+  "model": "/dev/shm/easyep-9756523/math_easyep_k48_g3-math-160k_heal-router-200",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 62.083333333333336,
+  "mean_tokens": 19274.254166666666,
+  "truncated_frac": 0.23333333333333334,
+  "batch_gen_seconds": 8920.752290725708,
+  "batch_output_tok_per_s": 1483.8892022326438,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

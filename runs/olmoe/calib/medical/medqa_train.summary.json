@@ -1,0 +1,15 @@
+{
+  "tag": "calib_medical",
+  "model": "allenai/OLMoE-1B-7B-0125-Instruct",
+  "bench": "medqa_train",
+  "n": 1,
+  "num_problems": 200,
+  "pass@1": 28.999999999999996,
+  "mean_tokens": 540.21,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 14.223982810974121,
+  "batch_output_tok_per_s": 7595.762834910288,
+  "batch_benches": [
+    "medqa_train"
+  ]
+}

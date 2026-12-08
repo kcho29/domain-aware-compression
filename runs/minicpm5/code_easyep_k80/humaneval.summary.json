@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k80",
+  "model": "/dev/shm/easyep-minicpm5-code-10111782/code_easyep_k80",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 72.5609756097561,
+  "mean_tokens": 9109.067073170732,
+  "truncated_frac": 0.25,
+  "batch_gen_seconds": 1595.9692931175232,
+  "batch_output_tok_per_s": 2203.8318751919737,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

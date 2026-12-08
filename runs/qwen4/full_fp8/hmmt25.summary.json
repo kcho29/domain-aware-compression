@@ -1,0 +1,17 @@
+{
+  "tag": "full_fp8",
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 75.83333333333333,
+  "mean_tokens": 13588.270833333334,
+  "truncated_frac": 0.2,
+  "batch_gen_seconds": 2269.3681523799896,
+  "batch_output_tok_per_s": 3051.46302187133,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

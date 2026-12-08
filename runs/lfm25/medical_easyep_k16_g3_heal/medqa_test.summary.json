@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k16_g3_heal",
+  "model": "/dev/shm/easyep-lfm25-medical-10110922/medical_easyep_k16_g3_heal.healed",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 59.70149253731343,
+  "mean_tokens": 2139.6048703849174,
+  "truncated_frac": 0.004713275726630008,
+  "batch_gen_seconds": 375.342303276062,
+  "batch_output_tok_per_s": 7256.6214259007265,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

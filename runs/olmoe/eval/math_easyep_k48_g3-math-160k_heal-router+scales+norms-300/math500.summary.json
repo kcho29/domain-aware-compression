@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k48_g3-math-160k_heal-router+scales+norms-300",
+  "model": "/dev/shm/easyep-olmoe-smash-10008524/math_easyep_k48_g3-math-160k_heal-router+scales+norms-300",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 19.0,
+  "mean_tokens": 727.472,
+  "truncated_frac": 0.006,
+  "batch_gen_seconds": 76.24475407600403,
+  "batch_output_tok_per_s": 10037.936501665103,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

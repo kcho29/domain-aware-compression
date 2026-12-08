@@ -1,0 +1,15 @@
+{
+  "tag": "full_fp8",
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 83.71212121212122,
+  "mean_tokens": 5959.955808080808,
+  "truncated_frac": 0.07575757575757576,
+  "batch_gen_seconds": 1784.142464876175,
+  "batch_output_tok_per_s": 2645.6883869571493,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

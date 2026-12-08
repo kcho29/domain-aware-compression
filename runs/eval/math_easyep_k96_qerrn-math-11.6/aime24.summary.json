@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k96_qerrn-math-11.6",
+  "model": "/dev/shm/easyep-9600156/math_easyep_k96_qerrn-math-11.6",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 79.16666666666666,
+  "mean_tokens": 14249.879166666668,
+  "truncated_frac": 0.025,
+  "batch_gen_seconds": 4743.600727081299,
+  "batch_output_tok_per_s": 720.9651901087135,
+  "batch_benches": [
+    "aime24"
+  ]
+}

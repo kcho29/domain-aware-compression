@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k64_q3",
+  "model": "/dev/shm/easyep-code-10012151/code_easyep_k64_q3",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 87.8048780487805,
+  "mean_tokens": 4512.798780487805,
+  "truncated_frac": 0.07926829268292683,
+  "batch_gen_seconds": 830.2121043205261,
+  "batch_output_tok_per_s": 2002.4774287778316,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

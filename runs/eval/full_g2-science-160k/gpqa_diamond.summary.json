@@ -1,0 +1,15 @@
+{
+  "tag": "full_g2-science-160k",
+  "model": "/dev/shm/easyep-9739457/full_g2-science-160k",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 44.19191919191919,
+  "mean_tokens": 11054.362373737375,
+  "truncated_frac": 0.10606060606060606,
+  "batch_gen_seconds": 4955.504239559174,
+  "batch_output_tok_per_s": 1766.733429488262,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

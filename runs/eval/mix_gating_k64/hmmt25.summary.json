@@ -1,0 +1,17 @@
+{
+  "tag": "mix_gating_k64",
+  "model": "/dev/shm/easyep-8785148/mix_gating_k64",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 19.166666666666668,
+  "mean_tokens": 31830.25,
+  "truncated_frac": 0.9708333333333333,
+  "batch_gen_seconds": 32555.663712263107,
+  "batch_output_tok_per_s": 693.0631548298275,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

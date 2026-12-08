@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 83.33333333333334,
+  "mean_tokens": 6057.425505050505,
+  "truncated_frac": 0.08712121212121213,
+  "batch_gen_seconds": 3185.9606273174286,
+  "batch_output_tok_per_s": 1505.8192994806304,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

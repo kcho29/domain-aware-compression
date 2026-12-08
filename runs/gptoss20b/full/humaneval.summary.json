@@ -1,0 +1,16 @@
+{
+  "tag": "full",
+  "model": "openai/gpt-oss-20b",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 98.17073170731707,
+  "mean_tokens": 772.469512195122,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 68.79035234451294,
+  "batch_output_tok_per_s": 4454.883418320566,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

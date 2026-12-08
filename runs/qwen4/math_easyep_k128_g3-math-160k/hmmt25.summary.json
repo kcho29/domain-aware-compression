@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k128_g3-math-160k",
+  "model": "/dev/shm/easyep-qwen4-10105793/math_easyep_k128_g3-math-160k",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 74.58333333333333,
+  "mean_tokens": 14692.341666666667,
+  "truncated_frac": 0.22083333333333333,
+  "batch_gen_seconds": 2218.8738651275635,
+  "batch_output_tok_per_s": 3511.7809635168355,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

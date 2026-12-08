@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "openai/gpt-oss-20b",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 86.72427336999215,
+  "mean_tokens": 625.6449332285939,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 109.32393026351929,
+  "batch_output_tok_per_s": 7285.193626685493,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

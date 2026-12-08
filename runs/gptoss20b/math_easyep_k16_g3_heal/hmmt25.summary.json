@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k16_g3_heal",
+  "model": "/dev/shm/easyep-gptoss20b-math-10111287/math_easyep_k16_g3_heal.healed",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 43.333333333333336,
+  "mean_tokens": 16041.783333333333,
+  "truncated_frac": 0.13333333333333333,
+  "batch_gen_seconds": 1441.551976442337,
+  "batch_output_tok_per_s": 3301.956556396425,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

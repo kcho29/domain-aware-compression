@@ -1,0 +1,19 @@
+{
+  "tag": "full_g3-medical-57k",
+  "model": "/dev/shm/easyep-9739452/full_g3-medical-57k",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 74.16666666666667,
+  "mean_tokens": 14892.95,
+  "truncated_frac": 0.0375,
+  "batch_gen_seconds": 11775.539160728455,
+  "batch_output_tok_per_s": 1829.8841951850816,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25",
+    "gpqa_diamond",
+    "medqa_test"
+  ]
+}

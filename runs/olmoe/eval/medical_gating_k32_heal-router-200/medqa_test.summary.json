@@ -1,0 +1,15 @@
+{
+  "tag": "medical_gating_k32_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/medical_gating_k32_heal-router-200",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 24.666142969363708,
+  "mean_tokens": 541.7423409269443,
+  "truncated_frac": 0.0007855459544383347,
+  "batch_gen_seconds": 66.31628704071045,
+  "batch_output_tok_per_s": 10399.225149270538,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

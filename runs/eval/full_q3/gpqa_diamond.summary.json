@@ -1,0 +1,15 @@
+{
+  "tag": "full_q3",
+  "model": "/dev/shm/easyep-9599058/full_q3",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 60.35353535353535,
+  "mean_tokens": 8151.080808080808,
+  "truncated_frac": 0.0012626262626262627,
+  "batch_gen_seconds": 1966.5902087688446,
+  "batch_output_tok_per_s": 3282.6645689655243,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

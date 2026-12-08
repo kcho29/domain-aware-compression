@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k64",
+  "model": "/dev/shm/easyep-9599101/medical_easyep_k64",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 0.0,
+  "mean_tokens": 18967.475,
+  "truncated_frac": 0.25,
+  "batch_gen_seconds": 6809.687751293182,
+  "batch_output_tok_per_s": 668.4879198955229,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

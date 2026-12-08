@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k64_g3-medical-57k_heal-router-200",
+  "model": "/dev/shm/easyep-9756525/medical_easyep_k64_g3-medical-57k_heal-router-200",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 83.03220738413198,
+  "mean_tokens": 2498.208169677926,
+  "truncated_frac": 0.009426551453260016,
+  "batch_gen_seconds": 1065.825801372528,
+  "batch_output_tok_per_s": 2983.8074813957783,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

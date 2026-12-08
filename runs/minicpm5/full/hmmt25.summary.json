@@ -1,0 +1,17 @@
+{
+  "tag": "full",
+  "model": "openbmb/MiniCPM5-15B-A2.5B",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 75.0,
+  "mean_tokens": 19470.95,
+  "truncated_frac": 0.25,
+  "batch_gen_seconds": 2618.2934925556183,
+  "batch_output_tok_per_s": 2188.34481936073,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

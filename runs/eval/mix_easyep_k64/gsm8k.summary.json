@@ -1,0 +1,16 @@
+{
+  "tag": "mix_easyep_k64",
+  "model": "/dev/shm/easyep-9959936/mix_easyep_k64",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 93.63153904473086,
+  "mean_tokens": 6573.7278241091735,
+  "truncated_frac": 0.15693707354056102,
+  "batch_gen_seconds": 11674.15912103653,
+  "batch_output_tok_per_s": 1268.596208639399,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

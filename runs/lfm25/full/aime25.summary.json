@@ -1,0 +1,17 @@
+{
+  "tag": "full",
+  "model": "LiquidAI/LFM2.5-8B-A1B",
+  "bench": "aime25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 42.5,
+  "mean_tokens": 18826.441666666666,
+  "truncated_frac": 0.4083333333333333,
+  "batch_gen_seconds": 1297.3301317691803,
+  "batch_output_tok_per_s": 5229.678116508214,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

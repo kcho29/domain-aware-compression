@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k64_q3",
+  "model": "/dev/shm/easyep-9803586/math_easyep_k64_q3",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 46.33838383838384,
+  "mean_tokens": 10100.34595959596,
+  "truncated_frac": 0.10606060606060606,
+  "batch_gen_seconds": 3694.7421429157257,
+  "batch_output_tok_per_s": 2165.096694322265,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

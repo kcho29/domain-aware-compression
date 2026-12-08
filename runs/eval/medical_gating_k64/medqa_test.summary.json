@@ -1,0 +1,15 @@
+{
+  "tag": "medical_gating_k64",
+  "model": "/dev/shm/easyep-8426375/medical_gating_k64",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 84.13197172034565,
+  "mean_tokens": 2077.1304006284367,
+  "truncated_frac": 0.009426551453260016,
+  "batch_gen_seconds": 1223.7152531147003,
+  "batch_output_tok_per_s": 2160.7861741281713,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

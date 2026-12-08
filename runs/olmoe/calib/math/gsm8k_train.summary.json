@@ -1,0 +1,15 @@
+{
+  "tag": "calib_math",
+  "model": "allenai/OLMoE-1B-7B-0125-Instruct",
+  "bench": "gsm8k_train",
+  "n": 1,
+  "num_problems": 300,
+  "pass@1": 74.33333333333333,
+  "mean_tokens": 284.27666666666664,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 18.01504874229431,
+  "batch_output_tok_per_s": 4733.986636393566,
+  "batch_benches": [
+    "gsm8k_train"
+  ]
+}

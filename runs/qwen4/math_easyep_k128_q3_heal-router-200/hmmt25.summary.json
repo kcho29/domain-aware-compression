@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k128_q3_heal-router-200",
+  "model": "/dev/shm/easyep-qwen4-10105790/math_easyep_k128_q3_heal-router-200.healed",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 69.58333333333333,
+  "mean_tokens": 15624.9,
+  "truncated_frac": 0.2833333333333333,
+  "batch_gen_seconds": 2351.5602130889893,
+  "batch_output_tok_per_s": 3532.97693750596,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

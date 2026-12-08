@@ -1,0 +1,17 @@
+{
+  "tag": "math_frequency_k32",
+  "model": "/dev/shm/easyep-8426364/math_frequency_k32",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 0.0,
+  "mean_tokens": 32636.833333333332,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 36349.095529556274,
+  "batch_output_tok_per_s": 645.9360723544974,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

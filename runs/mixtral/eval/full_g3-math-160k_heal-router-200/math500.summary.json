@@ -1,0 +1,16 @@
+{
+  "tag": "full_g3-math-160k_heal-router-200",
+  "model": "/dev/shm/easyep-mixtral-10018253/full_g3-math-160k_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 30.8,
+  "mean_tokens": 612.22,
+  "truncated_frac": 0.034,
+  "batch_gen_seconds": 213.88991951942444,
+  "batch_output_tok_per_s": 2860.377905488149,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

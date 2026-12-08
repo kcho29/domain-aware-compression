@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k16",
+  "model": "/dev/shm/easyep-gptoss20b-code-10111290/code_easyep_k16",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 95.1219512195122,
+  "mean_tokens": 938.609756097561,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 102.0476438999176,
+  "batch_output_tok_per_s": 3900.0508467429827,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

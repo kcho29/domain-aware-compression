@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k96_g3-science-160k_heal-router-200",
+  "model": "/jobtmp/kcho29/easyep235-science-k96-10152941/science_easyep_k96_g3-science-160k_heal-router-200.healed",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 71.21212121212122,
+  "mean_tokens": 8815.454545454546,
+  "truncated_frac": 0.0012626262626262627,
+  "batch_gen_seconds": 2635.204681158066,
+  "batch_output_tok_per_s": 2649.4488454429143,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

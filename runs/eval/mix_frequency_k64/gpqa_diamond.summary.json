@@ -1,0 +1,15 @@
+{
+  "tag": "mix_frequency_k64",
+  "model": "/dev/shm/easyep-8785152/mix_frequency_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 55.3030303030303,
+  "mean_tokens": 32267.241161616163,
+  "truncated_frac": 0.9911616161616161,
+  "batch_gen_seconds": 35950.071714401245,
+  "batch_output_tok_per_s": 710.8652022455536,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

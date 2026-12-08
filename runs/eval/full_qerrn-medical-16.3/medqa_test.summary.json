@@ -1,0 +1,15 @@
+{
+  "tag": "full_qerrn-medical-16.3",
+  "model": "/dev/shm/easyep-9601749/full_qerrn-medical-16.3",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 87.35271013354281,
+  "mean_tokens": 2198.475255302435,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 1073.9692475795746,
+  "batch_output_tok_per_s": 2605.9023629469766,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

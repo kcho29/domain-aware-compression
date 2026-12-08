@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k64_g3_heal",
+  "model": "/dev/shm/easyep-minicpm5-code-10111782/code_easyep_k64_g3_heal.healed",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 55.6420233463035,
+  "mean_tokens": 12359.260700389104,
+  "truncated_frac": 0.3657587548638132,
+  "batch_gen_seconds": 2257.4810070991516,
+  "batch_output_tok_per_s": 2233.4943169595163,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

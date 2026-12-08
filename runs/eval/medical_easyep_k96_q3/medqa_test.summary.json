@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k96_q3",
+  "model": "/dev/shm/easyep-9601758/medical_easyep_k96_q3",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 86.09583660644148,
+  "mean_tokens": 2231.564807541241,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 299.21650314331055,
+  "batch_output_tok_per_s": 9494.068576289055,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

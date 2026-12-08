@@ -1,0 +1,11 @@
+{
+  "tag": "medical_random_k64",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 0.15710919088766695,
+  "mean_tokens": 32517.7085624509,
+  "truncated_frac": 1.0,
+  "regraded_from": "runs/raw/medical_random_k64.jsonl",
+  "note": "mean_tokens from vLLM generate log (re-tokenized text undercounts degenerate output)"
+}

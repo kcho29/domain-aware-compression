@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k64",
+  "model": "/dev/shm/easyep-code-10011116/code_easyep_k64",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 83.26848249027238,
+  "mean_tokens": 3066.128404669261,
+  "truncated_frac": 0.05058365758754864,
+  "batch_gen_seconds": 755.2043442726135,
+  "batch_output_tok_per_s": 1925.579495177084,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

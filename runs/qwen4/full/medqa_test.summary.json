@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 95.12961508248232,
+  "mean_tokens": 827.2490180675569,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 660.1770961284637,
+  "batch_output_tok_per_s": 1595.1598535843173,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

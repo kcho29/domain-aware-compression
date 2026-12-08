@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "LiquidAI/LFM2.5-8B-A1B",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 49.74747474747475,
+  "mean_tokens": 11294.330808080807,
+  "truncated_frac": 0.06565656565656566,
+  "batch_gen_seconds": 1343.9703595638275,
+  "batch_output_tok_per_s": 6655.734582497079,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

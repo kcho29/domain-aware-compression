@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k64",
+  "model": "/dev/shm/easyep-9599095/science_easyep_k64",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 62.083333333333336,
+  "mean_tokens": 16653.695833333335,
+  "truncated_frac": 0.10833333333333334,
+  "batch_gen_seconds": 5347.611862659454,
+  "batch_output_tok_per_s": 747.4153140972882,
+  "batch_benches": [
+    "aime25"
+  ]
+}

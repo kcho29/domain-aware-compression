@@ -1,0 +1,17 @@
+{
+  "tag": "math_gating_k48",
+  "model": "/dev/shm/easyep-8785162/math_gating_k48",
+  "bench": "aime25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 1.25,
+  "mean_tokens": 32555.533333333333,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 37467.93124341965,
+  "batch_output_tok_per_s": 626.6476749800154,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

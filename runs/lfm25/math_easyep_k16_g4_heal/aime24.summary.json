@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k16_g4_heal",
+  "model": "/dev/shm/easyep-lfm25-math-10110920/math_easyep_k16_g4_heal.healed",
+  "bench": "aime24",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 47.5,
+  "mean_tokens": 21902.05,
+  "truncated_frac": 0.5083333333333333,
+  "batch_gen_seconds": 1416.5192229747772,
+  "batch_output_tok_per_s": 5839.7117849401,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

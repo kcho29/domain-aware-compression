@@ -1,0 +1,15 @@
+{
+  "tag": "calib_medical",
+  "model": "Qwen/Qwen3-235B-A22B",
+  "bench": "medqa_train",
+  "n": 1,
+  "num_problems": 25,
+  "pass@1": 100.0,
+  "mean_tokens": 1765.6,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 162.36560797691345,
+  "batch_output_tok_per_s": 271.8556013800423,
+  "batch_benches": [
+    "medqa_train"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k64_qerrn-science-8.8",
+  "model": "/dev/shm/easyep-9707402/science_easyep_k64_qerrn-science-8.8",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 60.22727272727273,
+  "mean_tokens": 7405.747474747474,
+  "truncated_frac": 0.022727272727272728,
+  "batch_gen_seconds": 4930.126603841782,
+  "batch_output_tok_per_s": 1189.6960202663859,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

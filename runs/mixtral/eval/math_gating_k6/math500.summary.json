@@ -1,0 +1,16 @@
+{
+  "tag": "math_gating_k6",
+  "model": "/dev/shm/easyep-mixtral-10008527/math_gating_k6",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 0.0,
+  "mean_tokens": 3993.17,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 1981.048229932785,
+  "batch_output_tok_per_s": 3665.293398862057,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

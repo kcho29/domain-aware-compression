@@ -1,0 +1,16 @@
+{
+  "tag": "math_gating_k32_heal-ce-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_gating_k32_heal-ce-router-200",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 44.04852160727824,
+  "mean_tokens": 294.1235784685368,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 61.56197142601013,
+  "batch_output_tok_per_s": 11649.448245203472,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

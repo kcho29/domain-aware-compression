@@ -1,0 +1,10 @@
+{
+  "format": "awq_moe_wna16_int4",
+  "bits": 4,
+  "group_size": 128,
+  "packed_expert_tensors": 9216,
+  "unquantized_tensors": 435,
+  "tensor_gb": 10.6005,
+  "safetensors_disk_gb": 10.6038,
+  "max_recon_err_sample": 0.008514
+}

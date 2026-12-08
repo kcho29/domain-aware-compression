@@ -1,0 +1,18 @@
+{
+  "tag": "math_easyep_k48_g3-math-160k_heal-router+attn+scales+norms-250",
+  "model": "/dev/shm/easyep-moonlight-10012157/math_easyep_k48_g3-math-160k_heal-router+attn+scales+norms-250",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 57.4,
+  "mean_tokens": 590.09,
+  "truncated_frac": 0.012,
+  "batch_gen_seconds": 124.75892114639282,
+  "batch_output_tok_per_s": 8005.271212854476,
+  "batch_benches": [
+    "gsm8k",
+    "math500",
+    "humaneval",
+    "mbpp"
+  ]
+}

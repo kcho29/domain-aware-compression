@@ -1,0 +1,15 @@
+{
+  "tag": "science_gating_k64_heal-router-200",
+  "model": "/dev/shm/easyep-9803590/science_gating_k64_heal-router-200",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 60.1010101010101,
+  "mean_tokens": 8034.825757575758,
+  "truncated_frac": 0.005050505050505051,
+  "batch_gen_seconds": 4453.886196136475,
+  "batch_output_tok_per_s": 1428.7706779576208,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

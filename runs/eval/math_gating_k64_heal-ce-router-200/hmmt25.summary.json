@@ -1,0 +1,17 @@
+{
+  "tag": "math_gating_k64_heal-ce-router-200",
+  "model": "/dev/shm/easyep-9803592/math_gating_k64_heal-ce-router-200",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 42.5,
+  "mean_tokens": 20834.65,
+  "truncated_frac": 0.275,
+  "batch_gen_seconds": 8093.7496819496155,
+  "batch_output_tok_per_s": 807.8379313585377,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

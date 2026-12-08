@@ -1,0 +1,17 @@
+{
+  "tag": "full",
+  "model": "allenai/OLMoE-1B-7B-0125-Instruct",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 30.243519245875884,
+  "mean_tokens": 546.3912018853102,
+  "truncated_frac": 0.0007855459544383347,
+  "batch_gen_seconds": 118.72751665115356,
+  "batch_output_tok_per_s": 12486.313550680976,
+  "batch_benches": [
+    "gsm8k",
+    "math500",
+    "medqa_test"
+  ]
+}

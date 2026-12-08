@@ -1,0 +1,17 @@
+{
+  "tag": "math_gating_k48_heal-router-200",
+  "model": "/dev/shm/easyep235-9853786/math_gating_k48_heal-router-200",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 0.0,
+  "mean_tokens": 24500.091666666667,
+  "truncated_frac": 0.75,
+  "batch_gen_seconds": 11282.53944849968,
+  "batch_output_tok_per_s": 795.3703189748927,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

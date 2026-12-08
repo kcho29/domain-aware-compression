@@ -1,0 +1,15 @@
+{
+  "tag": "medical_gating_k32",
+  "model": "/dev/shm/easyep_olmoe-9885131/medical_gating_k32",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 13.11861743912019,
+  "mean_tokens": 749.7179890023566,
+  "truncated_frac": 0.02670856245090338,
+  "batch_gen_seconds": 116.66075730323792,
+  "batch_output_tok_per_s": 8180.908662535408,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

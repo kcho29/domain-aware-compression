@@ -1,0 +1,15 @@
+{
+  "tag": "mix_gating_k64",
+  "model": "/dev/shm/easyep-8785149/mix_gating_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 52.77777777777778,
+  "mean_tokens": 30244.343434343435,
+  "truncated_frac": 0.9191919191919192,
+  "batch_gen_seconds": 42050.81271314621,
+  "batch_output_tok_per_s": 569.6327479661645,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

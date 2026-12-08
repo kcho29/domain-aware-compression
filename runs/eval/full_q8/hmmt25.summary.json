@@ -1,0 +1,15 @@
+{
+  "tag": "full_q8",
+  "model": "/dev/shm/easyep-9599050/full_q8",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 50.83333333333333,
+  "mean_tokens": 18566.345833333333,
+  "truncated_frac": 0.09166666666666666,
+  "batch_gen_seconds": 3016.5475561618805,
+  "batch_output_tok_per_s": 1477.159871356219,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

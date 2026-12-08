@@ -1,0 +1,15 @@
+{
+  "tag": "full_qerrn-math-14.5",
+  "model": "/dev/shm/easyep-9599076/full_qerrn-math-14.5",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 47.5,
+  "mean_tokens": 18568.4,
+  "truncated_frac": 0.0875,
+  "batch_gen_seconds": 7735.808325767517,
+  "batch_output_tok_per_s": 576.0763209651852,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

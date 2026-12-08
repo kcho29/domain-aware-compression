@@ -1,0 +1,15 @@
+{
+  "tag": "science_frequency_k64",
+  "model": "/dev/shm/easyep-8426368/science_frequency_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 55.93434343434344,
+  "mean_tokens": 30545.159090909092,
+  "truncated_frac": 0.9292929292929293,
+  "batch_gen_seconds": 42428.09098124504,
+  "batch_output_tok_per_s": 570.1827595941979,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

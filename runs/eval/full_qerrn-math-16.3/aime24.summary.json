@@ -1,0 +1,15 @@
+{
+  "tag": "full_qerrn-math-16.3",
+  "model": "/dev/shm/easyep-9707390/full_qerrn-math-16.3",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 80.0,
+  "mean_tokens": 13710.045833333334,
+  "truncated_frac": 0.004166666666666667,
+  "batch_gen_seconds": 5013.848132133484,
+  "batch_output_tok_per_s": 656.26459224242,
+  "batch_benches": [
+    "aime24"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tag": "math_easyep_k48",
+  "model": "/dev/shm/easyep-speed-9790349/math_easyep_k48",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "tp": 1,
+  "results": [
+    {
+      "batch_size": 1,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 256,
+      "seconds": 1.157,
+      "tok_per_s": 221.3
+    },
+    {
+      "batch_size": 8,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 2048,
+      "seconds": 4.769,
+      "tok_per_s": 429.4
+    },
+    {
+      "batch_size": 32,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 8192,
+      "seconds": 5.312,
+      "tok_per_s": 1542.3
+    },
+    {
+      "batch_size": 64,
+      "prompt_len": 256,
+      "gen_len": 256,
+      "output_tokens": 16384,
+      "seconds": 4.829,
+      "tok_per_s": 3392.5
+    }
+  ]
+}

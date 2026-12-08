@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k48_q3",
+  "model": "/dev/shm/easyep-moonlight-10012157/code_easyep_k48_q3",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 56.42023346303502,
+  "mean_tokens": 386.284046692607,
+  "truncated_frac": 0.027237354085603113,
+  "batch_gen_seconds": 59.369441747665405,
+  "batch_output_tok_per_s": 2748.5351924572665,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k48",
+  "model": "/dev/shm/easyep-dsv2lite-10012159/math_easyep_k48",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 62.09249431387415,
+  "mean_tokens": 317.74981046247154,
+  "truncated_frac": 0.0037907505686125853,
+  "batch_gen_seconds": 102.97522473335266,
+  "batch_output_tok_per_s": 6671.934941429395,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

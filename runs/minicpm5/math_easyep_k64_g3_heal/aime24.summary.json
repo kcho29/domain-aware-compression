@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k64_g3_heal",
+  "model": "/dev/shm/easyep-minicpm5-math-10111779/math_easyep_k64_g3_heal.healed",
+  "bench": "aime24",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 82.5,
+  "mean_tokens": 15296.358333333334,
+  "truncated_frac": 0.15833333333333333,
+  "batch_gen_seconds": 2456.0646176338196,
+  "batch_output_tok_per_s": 2563.999723291843,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

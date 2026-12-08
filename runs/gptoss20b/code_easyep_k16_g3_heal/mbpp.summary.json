@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k16_g3_heal",
+  "model": "/dev/shm/easyep-gptoss20b-code-10111290/code_easyep_k16_g3_heal.healed",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 66.9260700389105,
+  "mean_tokens": 887.182879377432,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 242.9934642314911,
+  "batch_output_tok_per_s": 1616.0805034076627,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

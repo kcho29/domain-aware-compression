@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k24",
+  "model": "/dev/shm/easyep-lfm25-science-10111806/science_easyep_k24",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 44.94949494949495,
+  "mean_tokens": 9599.742424242424,
+  "truncated_frac": 0.045454545454545456,
+  "batch_gen_seconds": 1076.9063651561737,
+  "batch_output_tok_per_s": 7060.034415245942,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

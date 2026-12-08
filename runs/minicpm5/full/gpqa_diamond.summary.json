@@ -1,0 +1,15 @@
+{
+  "tag": "full",
+  "model": "openbmb/MiniCPM5-15B-A2.5B",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 80.93434343434343,
+  "mean_tokens": 10508.820707070707,
+  "truncated_frac": 0.10101010101010101,
+  "batch_gen_seconds": 3432.8300547599792,
+  "batch_output_tok_per_s": 2424.5260811729686,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

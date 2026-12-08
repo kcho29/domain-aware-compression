@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k16_g4_heal",
+  "model": "/dev/shm/easyep-lfm25-science-10114209/science_easyep_k16_g4_heal.healed",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 32.57575757575758,
+  "mean_tokens": 13712.2601010101,
+  "truncated_frac": 0.19318181818181818,
+  "batch_gen_seconds": 2634.535892009735,
+  "batch_output_tok_per_s": 4122.209924312494,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tag": "science_gating_k64",
+  "model": "/dev/shm/easyep-8785143/science_gating_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 57.95454545454546,
+  "mean_tokens": 31701.103535353537,
+  "truncated_frac": 0.9696969696969697,
+  "batch_gen_seconds": 35398.99705314636,
+  "batch_output_tok_per_s": 709.2651230289134,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

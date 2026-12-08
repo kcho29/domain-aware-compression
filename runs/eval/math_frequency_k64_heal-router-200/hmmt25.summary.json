@@ -1,0 +1,17 @@
+{
+  "tag": "math_frequency_k64_heal-router-200",
+  "model": "/dev/shm/easyep-9756528/math_frequency_k64_heal-router-200",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 46.666666666666664,
+  "mean_tokens": 20513.375,
+  "truncated_frac": 0.275,
+  "batch_gen_seconds": 4001.3358869552612,
+  "batch_output_tok_per_s": 1619.2182268732497,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

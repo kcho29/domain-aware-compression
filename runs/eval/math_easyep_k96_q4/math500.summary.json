@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k96_q4",
+  "model": "/dev/shm/easyep-9599164/math_easyep_k96_q4",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 95.8,
+  "mean_tokens": 5234.876,
+  "truncated_frac": 0.004,
+  "batch_gen_seconds": 3365.3995847702026,
+  "batch_output_tok_per_s": 1564.6798745176523,
+  "batch_benches": [
+    "math500",
+    "gsm8k"
+  ]
+}

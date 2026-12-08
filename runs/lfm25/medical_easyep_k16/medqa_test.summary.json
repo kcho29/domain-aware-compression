@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k16",
+  "model": "/dev/shm/easyep-lfm25-medical-10110922/medical_easyep_k16",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 61.665357423409276,
+  "mean_tokens": 2199.8075412411627,
+  "truncated_frac": 0.0054988216810683424,
+  "batch_gen_seconds": 381.97934794425964,
+  "batch_output_tok_per_s": 7331.168596079812,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

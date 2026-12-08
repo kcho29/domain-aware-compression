@@ -1,0 +1,16 @@
+{
+  "tag": "code_gating_k32",
+  "model": "/dev/shm/easyep-moonlight-10017313/code_gating_k32",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 61.86770428015564,
+  "mean_tokens": 292.3657587548638,
+  "truncated_frac": 0.011673151750972763,
+  "batch_gen_seconds": 53.26961421966553,
+  "batch_output_tok_per_s": 2464.1627675152363,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

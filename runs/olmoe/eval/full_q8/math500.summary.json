@@ -1,0 +1,16 @@
+{
+  "tag": "full_q8",
+  "model": "/dev/shm/easyep_olmoe_bits-9886421/full_q8",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 21.6,
+  "mean_tokens": 801.036,
+  "truncated_frac": 0.02,
+  "batch_gen_seconds": 88.11117911338806,
+  "batch_output_tok_per_s": 9139.725606936485,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

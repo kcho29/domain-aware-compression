@@ -1,0 +1,15 @@
+{
+  "tag": "science_frequency_k64_heal-router-200",
+  "model": "/dev/shm/easyep-9803591/science_frequency_k64_heal-router-200",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 60.60606060606061,
+  "mean_tokens": 8402.448232323231,
+  "truncated_frac": 0.022727272727272728,
+  "batch_gen_seconds": 6346.470968723297,
+  "batch_output_tok_per_s": 1048.5731413246685,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

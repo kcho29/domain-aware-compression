@@ -1,0 +1,15 @@
+{
+  "tag": "full_qimp-medical-14.5",
+  "model": "/dev/shm/easyep-9714767/full_qimp-medical-14.5",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 86.56716417910447,
+  "mean_tokens": 1995.6645718774548,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 892.1837470531464,
+  "batch_output_tok_per_s": 2847.4863035682115,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

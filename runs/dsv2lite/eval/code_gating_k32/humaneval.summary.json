@@ -1,0 +1,16 @@
+{
+  "tag": "code_gating_k32",
+  "model": "/dev/shm/easyep-dsv2lite-10012159/code_gating_k32",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 14.02439024390244,
+  "mean_tokens": 637.0548780487804,
+  "truncated_frac": 0.06707317073170732,
+  "batch_gen_seconds": 66.08444213867188,
+  "batch_output_tok_per_s": 3318.572312978104,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

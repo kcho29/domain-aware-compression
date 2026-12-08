@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k96_q3",
+  "model": "/dev/shm/easyep-9707401/math_easyep_k96_q3",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 45.416666666666664,
+  "mean_tokens": 19627.616666666665,
+  "truncated_frac": 0.1,
+  "batch_gen_seconds": 7567.7380838394165,
+  "batch_output_tok_per_s": 622.4618172316701,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

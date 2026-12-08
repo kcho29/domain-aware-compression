@@ -1,0 +1,15 @@
+{
+  "tag": "minicpm5_2b",
+  "model": "openbmb/MiniCPM5-2B",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 77.4548311076198,
+  "mean_tokens": 4857.907305577376,
+  "truncated_frac": 0.0015710919088766694,
+  "batch_gen_seconds": 1548.3290321826935,
+  "batch_output_tok_per_s": 3994.058027370446,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

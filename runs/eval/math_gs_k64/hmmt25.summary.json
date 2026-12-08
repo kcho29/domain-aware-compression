@@ -1,0 +1,17 @@
+{
+  "tag": "math_gs_k64",
+  "model": "/dev/shm/easyep-8785155/math_gs_k64",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 0.4166666666666667,
+  "mean_tokens": 32636.833333333332,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 39377.94003009796,
+  "batch_output_tok_per_s": 596.2524190461465,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

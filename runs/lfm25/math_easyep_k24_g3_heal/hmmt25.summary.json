@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k24_g3_heal",
+  "model": "/dev/shm/easyep-lfm25-math-10111805/math_easyep_k24_g3_heal.healed",
+  "bench": "hmmt25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 26.666666666666668,
+  "mean_tokens": 22936.658333333333,
+  "truncated_frac": 0.4583333333333333,
+  "batch_gen_seconds": 1215.186196565628,
+  "batch_output_tok_per_s": 5702.07843010648,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

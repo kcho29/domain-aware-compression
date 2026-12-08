@@ -1,0 +1,15 @@
+{
+  "tag": "full_g3-wikitext2-57k",
+  "model": "/dev/shm/easyep-9739453/full_g3-wikitext2-57k",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 83.73919874312648,
+  "mean_tokens": 2410.6127258444617,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 302.54078006744385,
+  "batch_output_tok_per_s": 10143.128471196209,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

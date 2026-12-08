@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k48_g3-code-160k_heal-router-200",
+  "model": "/dev/shm/easyep235-code-10143881/code_easyep_k48_g3-code-160k_heal-router-200.healed",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 78.04878048780488,
+  "mean_tokens": 9340.646341463415,
+  "truncated_frac": 0.14634146341463414,
+  "batch_gen_seconds": 1469.4567024707794,
+  "batch_output_tok_per_s": 2732.51058928689,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

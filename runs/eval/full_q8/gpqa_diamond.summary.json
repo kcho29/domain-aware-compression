@@ -1,0 +1,15 @@
+{
+  "tag": "full_q8",
+  "model": "/dev/shm/easyep-9599052/full_q8",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 62.5,
+  "mean_tokens": 7735.95202020202,
+  "truncated_frac": 0.0012626262626262627,
+  "batch_gen_seconds": 1713.4364380836487,
+  "batch_output_tok_per_s": 3575.781315151937,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

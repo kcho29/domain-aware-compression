@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k6_heal-router-200",
+  "model": "/dev/shm/easyep-mixtral-10008527/math_easyep_k6_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 27.400000000000002,
+  "mean_tokens": 591.028,
+  "truncated_frac": 0.036,
+  "batch_gen_seconds": 185.11652088165283,
+  "batch_output_tok_per_s": 3328.066004405232,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

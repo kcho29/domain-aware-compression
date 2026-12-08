@@ -1,0 +1,18 @@
+{
+  "tag": "math_easyep_k48_g3-math-160k_heal-router-200",
+  "model": "/dev/shm/easyep-dsv2lite-10012160/math_easyep_k48_g3-math-160k_heal-router-200",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 61.48597422289613,
+  "mean_tokens": 280.33206974981044,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 117.3327248096466,
+  "batch_output_tok_per_s": 6585.681882472319,
+  "batch_benches": [
+    "gsm8k",
+    "math500",
+    "humaneval",
+    "mbpp"
+  ]
+}

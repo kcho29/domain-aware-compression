@@ -1,0 +1,16 @@
+{
+  "tag": "full",
+  "model": "NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 38.2,
+  "mean_tokens": 592.774,
+  "truncated_frac": 0.03,
+  "batch_gen_seconds": 206.5449984073639,
+  "batch_output_tok_per_s": 2937.9312240870286,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

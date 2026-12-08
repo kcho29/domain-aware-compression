@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k64_g3_heal",
+  "model": "/dev/shm/easyep-minicpm5-medical-10111781/medical_easyep_k64_g3_heal.healed",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 76.04084838963078,
+  "mean_tokens": 5221.0730557737625,
+  "truncated_frac": 0.05970149253731343,
+  "batch_gen_seconds": 1781.4370653629303,
+  "batch_output_tok_per_s": 3730.935057560358,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

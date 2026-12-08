@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k64_q4",
+  "model": "/dev/shm/easyep-9599063/math_easyep_k64_q4",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 42.5,
+  "mean_tokens": 20459.404166666667,
+  "truncated_frac": 0.3333333333333333,
+  "batch_gen_seconds": 3438.7271003723145,
+  "batch_output_tok_per_s": 1427.9286656589763,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

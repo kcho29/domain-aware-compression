@@ -1,0 +1,22 @@
+# environments / caches
+.venv/
+.venv-vllm/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# heavy run artifacts (live on Oscar under /oscar/scratch/$USER/easyep). Small summaries ARE committed:
+#   runs/eval/<tag>/<bench>.summary.json, runs/div/*.summary.json, runs/div/analysis/*.csv
+*.npz
+*.jsonl
+*.safetensors
+
+# Local credentials, coding-agent state, and generated previews
+.env
+.env.*
+.claude/
+.agents/
+.codex/
+.aws/
+work/

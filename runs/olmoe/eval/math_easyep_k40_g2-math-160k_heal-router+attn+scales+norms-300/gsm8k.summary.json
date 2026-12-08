@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k40_g2-math-160k_heal-router+attn+scales+norms-300",
+  "model": "/dev/shm/easyep-olmoe-smash-10012148/math_easyep_k40_g2-math-160k_heal-router+attn+scales+norms-300",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 35.10235026535254,
+  "mean_tokens": 294.96133434420017,
+  "truncated_frac": 0.000758150113722517,
+  "batch_gen_seconds": 73.08459448814392,
+  "batch_output_tok_per_s": 10381.339669649285,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

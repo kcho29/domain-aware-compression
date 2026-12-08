@@ -1,0 +1,16 @@
+{
+  "tag": "math_gating_k32",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_gating_k32",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 31.2357846853677,
+  "mean_tokens": 322.04852160727825,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 67.50687956809998,
+  "batch_output_tok_per_s": 11393.164739959959,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k24_g3-medical-160k_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/medical_easyep_k24_g3-medical-160k_heal-router-200",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 11.076197957580519,
+  "mean_tokens": 525.9434406912804,
+  "truncated_frac": 0.002356637863315004,
+  "batch_gen_seconds": 75.49274182319641,
+  "batch_output_tok_per_s": 8868.746634849032,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

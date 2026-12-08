@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k6",
+  "model": "/dev/shm/easyep-mixtral-10008527/math_easyep_k6",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 26.400000000000002,
+  "mean_tokens": 640.83,
+  "truncated_frac": 0.062,
+  "batch_gen_seconds": 185.18215131759644,
+  "batch_output_tok_per_s": 3212.777234559898,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

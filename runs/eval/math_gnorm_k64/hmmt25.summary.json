@@ -1,0 +1,17 @@
+{
+  "tag": "math_gnorm_k64",
+  "model": "/dev/shm/easyep-8785154/math_gnorm_k64",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 30.416666666666664,
+  "mean_tokens": 29974.9625,
+  "truncated_frac": 0.8708333333333333,
+  "batch_gen_seconds": 30334.787839651108,
+  "batch_output_tok_per_s": 691.7319847733387,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

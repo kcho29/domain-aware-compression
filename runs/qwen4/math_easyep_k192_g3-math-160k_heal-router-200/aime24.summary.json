@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k192_g3-math-160k_heal-router-200",
+  "model": "/jobtmp/kcho29/easyep-qwen4-math-10144369/math_easyep_k192_g3-math-160k_heal-router-200.healed",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 90.41666666666667,
+  "mean_tokens": 7841.070833333333,
+  "truncated_frac": 0.08333333333333333,
+  "batch_gen_seconds": 815.4496085643768,
+  "batch_output_tok_per_s": 9838.831137738669,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

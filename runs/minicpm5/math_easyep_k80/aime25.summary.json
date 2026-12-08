@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k80",
+  "model": "/dev/shm/easyep-minicpm5-math-10111779/math_easyep_k80",
+  "bench": "aime25",
+  "n": 4,
+  "num_problems": 30,
+  "pass@1": 82.5,
+  "mean_tokens": 14240.741666666667,
+  "truncated_frac": 0.16666666666666666,
+  "batch_gen_seconds": 1761.7083146572113,
+  "batch_output_tok_per_s": 3051.740719658295,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

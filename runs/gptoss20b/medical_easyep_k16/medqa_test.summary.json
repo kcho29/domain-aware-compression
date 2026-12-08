@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k16",
+  "model": "/dev/shm/easyep-gptoss20b-medical-10111289/medical_easyep_k16",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 81.9324430479183,
+  "mean_tokens": 764.7376276512176,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 139.20779371261597,
+  "batch_output_tok_per_s": 6993.22196004155,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

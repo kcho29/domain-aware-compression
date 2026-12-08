@@ -1,0 +1,16 @@
+{
+  "tag": "full_g3-math-160k",
+  "model": "/dev/shm/easyep_olmoe-9885131/full_g3-math-160k",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 63.30553449583017,
+  "mean_tokens": 318.6823351023503,
+  "truncated_frac": 0.001516300227445034,
+  "batch_gen_seconds": 83.4160213470459,
+  "batch_output_tok_per_s": 9686.520490330422,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

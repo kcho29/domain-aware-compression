@@ -1,0 +1,16 @@
+{
+  "tag": "math_frequency_k32",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_frequency_k32",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 29.037149355572407,
+  "mean_tokens": 324.30401819560274,
+  "truncated_frac": 0.000758150113722517,
+  "batch_gen_seconds": 65.80943846702576,
+  "batch_output_tok_per_s": 11435.289793227304,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

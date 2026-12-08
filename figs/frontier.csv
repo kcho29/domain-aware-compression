@@ -1,0 +1,107 @@
+domain,series,tag,model_gb,pass1
+math,Quantize only (RTN),full,61.064220672,67.6388888888889
+math,Quantize only (RTN),full_q3,14.491717632,64.02777777777777
+math,Quantize only (RTN),full_q4,18.14390784,66.3888888888889
+math,Quantize only (RTN),full_q8,32.752668672,67.63888888888889
+math,Prune only (EASY-EP),math_easyep_k32,17.5776768,1.527777777777778
+math,Prune only (EASY-EP),math_easyep_k48,24.825434112,35.69444444444445
+math,Prune only (EASY-EP),math_easyep_k64,32.073191424,62.22222222222223
+math,Prune only (EASY-EP),math_easyep_k80,39.320948736,65.97222222222221
+math,Prune only (EASY-EP),math_easyep_k96,46.568706048,67.77777777777779
+math,Prune only (EASY-EP),full,61.064220672,67.6388888888889
+math,Prune + uniform RTN,math_easyep_k64_q3,8.786939904,59.72222222222222
+math,Prune + uniform RTN,math_easyep_k64_q4,10.613035008,61.666666666666664
+math,Prune + uniform RTN,math_easyep_k80_q3,10.213134336,60.833333333333336
+math,Prune + uniform RTN,math_easyep_k96_q3,11.639328768,64.72222222222221
+math,Prune + allocated bits,full_qerrn-math-14.5,14.499445248,65.97222222222221
+math,Prune + allocated bits,full_qerrn-math-16.3,16.299979776,66.80555555555556
+math,Prune + allocated bits,math_easyep_k64_qerrn-math-8.8,8.799422976,56.80555555555555
+math,Prune + allocated bits,math_easyep_k80_qerrn-math-10.2,10.1994624,64.72222222222221
+math,Prune + allocated bits,math_easyep_k80_qimp-math-10.2,10.1994624,64.16666666666667
+math,Prune + allocated bits,math_easyep_k96_qerrn-math-11.6,11.599501824,65.55555555555556
+math,Domain GPTQ,full_g3-math-160k,14.491717632,65.13888888888889
+math,Domain GPTQ,math_easyep_k64_g3-math-160k,8.786939904,60.27777777777778
+math,Prune + RTN + router heal,math_easyep_k48_q3_heal-router-200,7.360745472,60.0
+math,Prune + RTN + router heal,math_easyep_k64_q3_heal-router-200,8.786939904,61.805555555555564
+math,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k48_g3-math-160k_heal-router+attn+scales+norms-250,7.360745472,57.77777777777778
+math,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k48_g3-math-160k_heal-router-200,7.360745472,61.38888888888889
+math,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k64_g2-math-160k_heal-router+attn+scales+norms-300,6.9608448,40.0
+math,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k64_g3-math-160k_heal-router+attn+scales+norms-250,8.786939904,63.88888888888889
+math,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k64_g3-math-160k_heal-router-200,8.786939904,64.58333333333333
+math_broad,Quantize only (RTN),full,61.064220672,96.7562547384382
+math_broad,Quantize only (RTN),full_q3,14.491717632,96.21834723275208
+math_broad,Quantize only (RTN),full_q4,18.14390784,95.98043972706596
+math_broad,Quantize only (RTN),full_q8,32.752668672,96.39416224412435
+math_broad,Prune only (EASY-EP),full,61.064220672,96.7562547384382
+math_broad,Prune + uniform RTN,math_easyep_k64_q3,8.786939904,91.04715693707354
+math_broad,Prune + uniform RTN,math_easyep_k96_q4,14.378471424,95.58764215314633
+math_broad,Prune + allocated bits,full_qerrn-math-14.5,14.499445248,96.12880970432145
+math_broad,Prune + allocated bits,math_easyep_k64_qerrn-math-8.8,8.799422976,87.58900682335103
+math_broad,Pipeline (EASY-EP + GPTQ + heal),math_easyep_k64_g3-math-160k_heal-router-200,8.786939904,94.61576952236543
+science,Quantize only (RTN),full,61.064220672,63.25757575757576
+science,Quantize only (RTN),full_q3,14.491717632,60.35353535353535
+science,Quantize only (RTN),full_q4,18.14390784,62.62626262626263
+science,Quantize only (RTN),full_q8,32.752668672,62.5
+science,Prune only (EASY-EP),science_easyep_k32,17.5776768,2.6515151515151514
+science,Prune only (EASY-EP),science_easyep_k64,32.073191424,63.005050505050505
+science,Prune only (EASY-EP),science_easyep_k80,39.320948736,64.01515151515152
+science,Prune only (EASY-EP),science_easyep_k96,46.568706048,63.63636363636363
+science,Prune only (EASY-EP),full,61.064220672,63.25757575757576
+science,Prune + uniform RTN,science_easyep_k48_q3,7.360745472,53.535353535353536
+science,Prune + uniform RTN,science_easyep_k64_q3,8.786939904,59.59595959595959
+science,Prune + uniform RTN,science_easyep_k64_q4,10.613035008,61.489898989899
+science,Prune + uniform RTN,science_easyep_k80_q3,10.213134336,62.37373737373737
+science,Prune + uniform RTN,science_easyep_k80_q4,12.495753216,61.23737373737374
+science,Prune + uniform RTN,science_easyep_k96_q3,11.639328768,62.5
+science,Prune + uniform RTN,science_easyep_k96_q4,14.378471424,63.63636363636363
+science,Prune + allocated bits,full_qerrn-science-14.5,14.499445248,63.510101010101
+science,Prune + allocated bits,full_qerrn-science-16.3,16.299979776,61.489898989899
+science,Prune + allocated bits,science_easyep_k64_qerrn-science-8.8,8.799422976,60.22727272727273
+science,Prune + allocated bits,science_easyep_k64_qerrn-science-9.7,9.699987456,62.37373737373737
+science,Prune + allocated bits,science_easyep_k80_qerrn-science-10.2,10.1994624,63.005050505050505
+science,Prune + allocated bits,science_easyep_k80_qerrn-science-11.0,10.999567872,65.15151515151516
+science,Prune + allocated bits,science_easyep_k80_qimp-science-10.2,10.1994624,62.247474747474755
+science,Prune + allocated bits,science_easyep_k96_qerrn-science-11.6,11.599501824,62.752525252525245
+science,Prune + allocated bits,science_easyep_k96_qerrn-science-12.5,12.499471872,63.76262626262626
+science,Domain GPTQ,full_g2-science-160k,10.839527424,44.19191919191919
+science,Domain GPTQ,full_g3-science-160k,14.491717632,63.13131313131313
+science,Domain GPTQ,science_easyep_k64_g3-science-160k,8.786939904,59.46969696969697
+science,Prune + RTN + router heal,science_easyep_k48_q3_heal-router-200,7.360745472,55.80808080808081
+science,Prune + RTN + router heal,science_easyep_k64_q3_heal-router-200,8.786939904,61.61616161616161
+science,Pipeline (EASY-EP + GPTQ + heal),science_easyep_k64_g3-science-160k_heal-router-200,8.786939904,63.38383838383839
+medical,Quantize only (RTN),full,61.064220672,86.64571877454831
+medical,Quantize only (RTN),full_q3,14.491717632,85.46739984289081
+medical,Quantize only (RTN),full_q4,18.14390784,86.17439120188531
+medical,Quantize only (RTN),full_q8,32.752668672,86.41005498821681
+medical,Prune only (EASY-EP),medical_easyep_k32,17.5776768,7.9340141398271795
+medical,Prune only (EASY-EP),medical_easyep_k48,24.825434112,80.91123330714846
+medical,Prune only (EASY-EP),medical_easyep_k64,32.073191424,84.68185388845248
+medical,Prune only (EASY-EP),medical_easyep_k80,39.320948736,86.17439120188531
+medical,Prune only (EASY-EP),medical_easyep_k96,46.568706048,86.56716417910447
+medical,Prune only (EASY-EP),full,61.064220672,86.64571877454831
+medical,Prune + uniform RTN,medical_easyep_k48_q3,7.360745472,79.73291437549096
+medical,Prune + uniform RTN,medical_easyep_k48_q4,8.7303168,82.1681068342498
+medical,Prune + uniform RTN,medical_easyep_k64_q3,8.786939904,83.11076197957581
+medical,Prune + uniform RTN,medical_easyep_k64_q4,10.613035008,84.2890809112333
+medical,Prune + uniform RTN,medical_easyep_k80_q3,10.213134336,84.44619010212098
+medical,Prune + uniform RTN,medical_easyep_k80_q4,12.495753216,85.54595443833463
+medical,Prune + uniform RTN,medical_easyep_k96_q3,11.639328768,86.09583660644148
+medical,Prune + uniform RTN,medical_easyep_k96_q4,14.378471424,85.86017282010998
+medical,Prune + allocated bits,full_qerrn-medical-14.5,14.499445248,87.11704634721131
+medical,Prune + allocated bits,full_qerrn-medical-16.3,16.299979776,87.35271013354281
+medical,Prune + allocated bits,full_qimp-medical-14.5,14.499445248,86.56716417910447
+medical,Prune + allocated bits,medical_easyep_k48_qerrn-medical-8.0,7.999759872,80.20424194815396
+medical,Prune + allocated bits,medical_easyep_k64_qerrn-medical-8.8,8.799422976,84.60329929300863
+medical,Prune + allocated bits,medical_easyep_k64_qerrn-medical-9.7,9.699987456,85.15318146111548
+medical,Prune + allocated bits,medical_easyep_k64_qimp-medical-8.8,8.799422976,84.13197172034565
+medical,Prune + allocated bits,medical_easyep_k80_qerrn-medical-10.2,10.1994624,85.70306362922231
+medical,Prune + allocated bits,medical_easyep_k80_qerrn-medical-11.0,10.999567872,85.78161822466615
+medical,Prune + allocated bits,medical_easyep_k80_qimp-medical-10.2,10.1994624,85.07462686567165
+medical,Prune + allocated bits,medical_easyep_k80_quse-medical-10.2,10.1994624,84.05341712490181
+medical,Prune + allocated bits,medical_easyep_k96_qerrn-medical-11.6,11.599501824,85.9387274155538
+medical,Prune + allocated bits,medical_easyep_k96_qerrn-medical-12.5,12.499471872,85.38884524744698
+medical,Domain GPTQ,full_g2-medical-57k,10.839527424,63.079340141398276
+medical,Domain GPTQ,full_g3-medical-57k,14.491717632,86.41005498821681
+medical,Prune + RTN + router heal,medical_easyep_k48_q3_heal-router-200,7.360745472,80.36135113904163
+medical,Pipeline (EASY-EP + GPTQ + heal),medical_easyep_k64_g3-medical-160k_heal-router-200,8.786939904,83.66064414768263
+medical,Pipeline (EASY-EP + GPTQ + heal),medical_easyep_k64_g3-medical-57k_heal-router-200,8.786939904,83.03220738413198

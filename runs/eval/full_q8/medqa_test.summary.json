@@ -1,0 +1,15 @@
+{
+  "tag": "full_q8",
+  "model": "/dev/shm/easyep-9599053/full_q8",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 86.41005498821681,
+  "mean_tokens": 2115.629222309505,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 973.766125202179,
+  "batch_output_tok_per_s": 2765.7524022421944,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

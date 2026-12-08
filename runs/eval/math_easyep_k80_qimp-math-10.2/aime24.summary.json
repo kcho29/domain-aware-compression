@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k80_qimp-math-10.2",
+  "model": "/dev/shm/easyep-9714768/math_easyep_k80_qimp-math-10.2",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 75.83333333333333,
+  "mean_tokens": 13791.820833333333,
+  "truncated_frac": 0.0375,
+  "batch_gen_seconds": 4216.652482509613,
+  "batch_output_tok_per_s": 784.9916524375219,
+  "batch_benches": [
+    "aime24"
+  ]
+}

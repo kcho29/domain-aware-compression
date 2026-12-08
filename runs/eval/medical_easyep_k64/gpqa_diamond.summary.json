@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k64",
+  "model": "/dev/shm/easyep-9599103/medical_easyep_k64",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 27.904040404040405,
+  "mean_tokens": 10368.255050505051,
+  "truncated_frac": 0.1527777777777778,
+  "batch_gen_seconds": 9910.518154859543,
+  "batch_output_tok_per_s": 828.580087507683,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

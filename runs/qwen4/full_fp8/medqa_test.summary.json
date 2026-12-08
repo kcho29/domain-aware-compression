@@ -1,0 +1,15 @@
+{
+  "tag": "full_fp8",
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 94.89395129615083,
+  "mean_tokens": 807.9638648860958,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 454.9896237850189,
+  "batch_output_tok_per_s": 2260.5746290293,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

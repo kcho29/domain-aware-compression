@@ -1,0 +1,16 @@
+{
+  "tag": "math_gating_k24_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_gating_k24_heal-router-200",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 5.800000000000001,
+  "mean_tokens": 591.264,
+  "truncated_frac": 0.008,
+  "batch_gen_seconds": 71.07275533676147,
+  "batch_output_tok_per_s": 10351.434899548154,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tag": "math_easyep_k64_qerrn-math-8.8",
+  "model": "/dev/shm/easyep-9599080/math_easyep_k64_qerrn-math-8.8",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 71.25,
+  "mean_tokens": 16341.5875,
+  "truncated_frac": 0.26666666666666666,
+  "batch_gen_seconds": 2228.609082698822,
+  "batch_output_tok_per_s": 1759.8335349376403,
+  "batch_benches": [
+    "aime24"
+  ]
+}

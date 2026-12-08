@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k32",
+  "model": "/dev/shm/easyep-8602998/science_easyep_k32",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 2.6515151515151514,
+  "mean_tokens": 32518.530303030304,
+  "truncated_frac": 1.0,
+  "batch_gen_seconds": 22585.687982559204,
+  "batch_output_tok_per_s": 1140.3095632901643,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

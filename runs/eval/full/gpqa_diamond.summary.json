@@ -1,0 +1,19 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen3-30B-A3B",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 63.25757575757576,
+  "mean_tokens": 7719.0,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 26445.20305943489,
+  "batch_output_tok_per_s": 780.0774285467268,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25",
+    "gpqa_diamond",
+    "medqa_test"
+  ]
+}

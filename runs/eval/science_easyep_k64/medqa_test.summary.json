@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k64",
+  "model": "/dev/shm/easyep-9599098/science_easyep_k64",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 81.77533385703065,
+  "mean_tokens": 1846.2796543597801,
+  "truncated_frac": 0.006284367635506678,
+  "batch_gen_seconds": 1008.3161566257477,
+  "batch_output_tok_per_s": 2330.9296241618745,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

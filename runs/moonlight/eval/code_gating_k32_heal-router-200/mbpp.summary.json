@@ -1,0 +1,16 @@
+{
+  "tag": "code_gating_k32_heal-router-200",
+  "model": "/dev/shm/easyep-moonlight-10012156/code_gating_k32_heal-router-200",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 61.478599221789885,
+  "mean_tokens": 301.3852140077821,
+  "truncated_frac": 0.011673151750972763,
+  "batch_gen_seconds": 49.808959007263184,
+  "batch_output_tok_per_s": 2624.909305591687,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

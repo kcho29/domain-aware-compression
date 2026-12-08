@@ -1,0 +1,16 @@
+{
+  "tag": "full_q8",
+  "model": "/dev/shm/easyep-9599051/full_q8",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 96.2,
+  "mean_tokens": 4944.5,
+  "truncated_frac": 0.002,
+  "batch_gen_seconds": 831.0089802742004,
+  "batch_output_tok_per_s": 5865.917355539964,
+  "batch_benches": [
+    "math500",
+    "gsm8k"
+  ]
+}

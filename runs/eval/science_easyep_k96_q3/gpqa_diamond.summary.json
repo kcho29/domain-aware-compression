@@ -1,0 +1,15 @@
+{
+  "tag": "science_easyep_k96_q3",
+  "model": "/dev/shm/easyep-9707393/science_easyep_k96_q3",
+  "bench": "gpqa_diamond",
+  "n": 4,
+  "num_problems": 198,
+  "pass@1": 62.5,
+  "mean_tokens": 8216.742424242424,
+  "truncated_frac": 0.0,
+  "batch_gen_seconds": 5806.8340764045715,
+  "batch_output_tok_per_s": 1120.6898482674333,
+  "batch_benches": [
+    "gpqa_diamond"
+  ]
+}

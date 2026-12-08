@@ -1,0 +1,17 @@
+{
+  "tag": "math_easyep_k96",
+  "model": "/dev/shm/easyep-8785157/math_easyep_k96",
+  "bench": "aime24",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 81.25,
+  "mean_tokens": 13963.929166666667,
+  "truncated_frac": 0.008333333333333333,
+  "batch_gen_seconds": 19244.692195415497,
+  "batch_output_tok_per_s": 626.5553575791898,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

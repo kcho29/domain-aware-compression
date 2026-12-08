@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k48",
+  "model": "/dev/shm/easyep235-code-10143881/code_easyep_k48",
+  "bench": "humaneval",
+  "n": 1,
+  "num_problems": 164,
+  "pass@1": 79.26829268292683,
+  "mean_tokens": 2982.1768292682927,
+  "truncated_frac": 0.012195121951219513,
+  "batch_gen_seconds": 968.5065634250641,
+  "batch_output_tok_per_s": 1933.068985489489,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

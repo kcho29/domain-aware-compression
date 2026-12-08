@@ -1,0 +1,16 @@
+{
+  "tag": "full_q3",
+  "model": "/dev/shm/easyep-moonlight-10017313/full_q3",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 73.99545109931766,
+  "mean_tokens": 310.40561031084155,
+  "truncated_frac": 0.001516300227445034,
+  "batch_gen_seconds": 116.44572472572327,
+  "batch_output_tok_per_s": 6513.437928154807,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

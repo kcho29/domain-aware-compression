@@ -1,0 +1,16 @@
+{
+  "tag": "math_easyep_k16",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_easyep_k16",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 0.0,
+  "mean_tokens": 1770.67,
+  "truncated_frac": 0.35,
+  "batch_gen_seconds": 489.5064661502838,
+  "batch_output_tok_per_s": 5948.855023103992,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

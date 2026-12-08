@@ -1,0 +1,16 @@
+{
+  "tag": "code_easyep_k48_g3-code-160k_heal-router+attn+scales+norms-250",
+  "model": "/dev/shm/easyep-dsv2lite-10012160/code_easyep_k48_g3-code-160k_heal-router+attn+scales+norms-250",
+  "bench": "mbpp",
+  "n": 1,
+  "num_problems": 257,
+  "pass@1": 36.964980544747085,
+  "mean_tokens": 273.89494163424126,
+  "truncated_frac": 0.0311284046692607,
+  "batch_gen_seconds": 59.53973364830017,
+  "batch_output_tok_per_s": 1738.5197020100406,
+  "batch_benches": [
+    "humaneval",
+    "mbpp"
+  ]
+}

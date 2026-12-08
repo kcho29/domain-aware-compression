@@ -1,0 +1,275 @@
+{
+ "meta": {
+  "bench": "aime24",
+  "model": "Qwen/Qwen3-30B-A3B",
+  "max_len": 8192,
+  "configs": [
+   "full_qerrn-math-12.0",
+   "full_qerrn-math-13.0",
+   "full_qerrn-math-14.5",
+   "full_qerrn-math-16.3",
+   "math_easyep_k96_q4",
+   "math_easyep_k96_q3",
+   "math_easyep_k96_qerrn-math-10.0",
+   "math_easyep_k96_qerrn-math-11.6",
+   "math_easyep_k96_qerrn-math-12.5",
+   "math_easyep_k80_q4",
+   "math_easyep_k80_q3",
+   "math_easyep_k80_qerrn-math-9.0",
+   "math_easyep_k80_qerrn-math-10.2",
+   "math_easyep_k80_qerrn-math-11.0",
+   "math_easyep_k64_q4",
+   "math_easyep_k64_q3",
+   "math_easyep_k64_qerrn-math-8.0",
+   "math_easyep_k64_qerrn-math-8.8",
+   "math_easyep_k64_qerrn-math-9.7",
+   "math_easyep_k48_q4",
+   "math_easyep_k48_q3",
+   "math_easyep_k48_qerrn-math-6.8",
+   "math_easyep_k48_qerrn-math-7.4",
+   "math_easyep_k48_qerrn-math-8.0"
+  ],
+  "ids": [
+   "aime2024-60",
+   "aime2024-61",
+   "aime2024-62",
+   "aime2024-63",
+   "aime2024-64",
+   "aime2024-65",
+   "aime2024-66",
+   "aime2024-67",
+   "aime2024-68",
+   "aime2024-69",
+   "aime2024-70",
+   "aime2024-71",
+   "aime2024-72",
+   "aime2024-73",
+   "aime2024-74",
+   "aime2024-75",
+   "aime2024-76",
+   "aime2024-77",
+   "aime2024-78",
+   "aime2024-79",
+   "aime2024-80",
+   "aime2024-81",
+   "aime2024-82",
+   "aime2024-83",
+   "aime2024-84",
+   "aime2024-85",
+   "aime2024-86",
+   "aime2024-87",
+   "aime2024-88",
+   "aime2024-89"
+  ],
+  "correct": [
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ],
+  "finish": [
+   "stop",
+   "stop",
+   "length",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "length",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop",
+   "stop"
+  ]
+ },
+ "summary": {
+  "full_qerrn-math-12.0": {
+   "tv_raw": 0.06695808470249176,
+   "kl_raw": 0.07002537697553635,
+   "tv_samp": 0.06997077912092209,
+   "top1": 0.9277387261390686
+  },
+  "full_qerrn-math-13.0": {
+   "tv_raw": 0.04125990718603134,
+   "kl_raw": 0.029219234362244606,
+   "tv_samp": 0.04292617738246918,
+   "top1": 0.9559609293937683
+  },
+  "full_qerrn-math-14.5": {
+   "tv_raw": 0.030052881687879562,
+   "kl_raw": 0.016364406794309616,
+   "tv_samp": 0.03151289373636246,
+   "top1": 0.9675461053848267
+  },
+  "full_qerrn-math-16.3": {
+   "tv_raw": 0.02200644090771675,
+   "kl_raw": 0.009264552965760231,
+   "tv_samp": 0.02325700782239437,
+   "top1": 0.9755700826644897
+  },
+  "math_easyep_k96_q4": {
+   "tv_raw": 0.02801636792719364,
+   "kl_raw": 0.014498928561806679,
+   "tv_samp": 0.029298650100827217,
+   "top1": 0.9694898128509521
+  },
+  "math_easyep_k96_q3": {
+   "tv_raw": 0.05043437331914902,
+   "kl_raw": 0.04427189379930496,
+   "tv_samp": 0.05262403190135956,
+   "top1": 0.9459025859832764
+  },
+  "math_easyep_k96_qerrn-math-10.0": {
+   "tv_raw": 0.06790445744991302,
+   "kl_raw": 0.07325735688209534,
+   "tv_samp": 0.07105668634176254,
+   "top1": 0.9267510175704956
+  },
+  "math_easyep_k96_qerrn-math-11.6": {
+   "tv_raw": 0.036946967244148254,
+   "kl_raw": 0.024570852518081665,
+   "tv_samp": 0.038803353905677795,
+   "top1": 0.9599253535270691
+  },
+  "math_easyep_k96_qerrn-math-12.5": {
+   "tv_raw": 0.031040387228131294,
+   "kl_raw": 0.017964022234082222,
+   "tv_samp": 0.03253990411758423,
+   "top1": 0.9664722681045532
+  },
+  "math_easyep_k80_q4": {
+   "tv_raw": 0.033128343522548676,
+   "kl_raw": 0.02352408692240715,
+   "tv_samp": 0.03402139991521835,
+   "top1": 0.9650903940200806
+  },
+  "math_easyep_k80_q3": {
+   "tv_raw": 0.05352095887064934,
+   "kl_raw": 0.05312329903244972,
+   "tv_samp": 0.05597088858485222,
+   "top1": 0.9419834613800049
+  },
+  "math_easyep_k80_qerrn-math-9.0": {
+   "tv_raw": 0.07192640006542206,
+   "kl_raw": 0.08524060249328613,
+   "tv_samp": 0.07525144517421722,
+   "top1": 0.922646164894104
+  },
+  "math_easyep_k80_qerrn-math-10.2": {
+   "tv_raw": 0.044788941740989685,
+   "kl_raw": 0.03669854253530502,
+   "tv_samp": 0.046797506511211395,
+   "top1": 0.9517518281936646
+  },
+  "math_easyep_k80_qerrn-math-11.0": {
+   "tv_raw": 0.04001282528042793,
+   "kl_raw": 0.03245922178030014,
+   "tv_samp": 0.04176601767539978,
+   "top1": 0.9570845365524292
+  },
+  "math_easyep_k64_q4": {
+   "tv_raw": 0.04682469367980957,
+   "kl_raw": 0.04886605218052864,
+   "tv_samp": 0.047975387424230576,
+   "top1": 0.9513667225837708
+  },
+  "math_easyep_k64_q3": {
+   "tv_raw": 0.06373973190784454,
+   "kl_raw": 0.07740887999534607,
+   "tv_samp": 0.0661536231637001,
+   "top1": 0.9320882558822632
+  },
+  "math_easyep_k64_qerrn-math-8.0": {
+   "tv_raw": 0.0831567719578743,
+   "kl_raw": 0.11631111800670624,
+   "tv_samp": 0.08625226467847824,
+   "top1": 0.9117134213447571
+  },
+  "math_easyep_k64_qerrn-math-8.8": {
+   "tv_raw": 0.061003196984529495,
+   "kl_raw": 0.06872807443141937,
+   "tv_samp": 0.0631793886423111,
+   "top1": 0.9353866577148438
+  },
+  "math_easyep_k64_qerrn-math-9.7": {
+   "tv_raw": 0.05651933699846268,
+   "kl_raw": 0.060767076909542084,
+   "tv_samp": 0.05845028907060623,
+   "top1": 0.9401077628135681
+  },
+  "math_easyep_k48_q4": {
+   "tv_raw": 0.07013605535030365,
+   "kl_raw": 0.08648908883333206,
+   "tv_samp": 0.07146661728620529,
+   "top1": 0.9272494316101074
+  },
+  "math_easyep_k48_q3": {
+   "tv_raw": 0.08408036082983017,
+   "kl_raw": 0.11108096688985825,
+   "tv_samp": 0.08538804948329926,
+   "top1": 0.9134577512741089
+  },
+  "math_easyep_k48_qerrn-math-6.8": {
+   "tv_raw": 0.10523270815610886,
+   "kl_raw": 0.17499947547912598,
+   "tv_samp": 0.10798759013414383,
+   "top1": 0.8899702429771423
+  },
+  "math_easyep_k48_qerrn-math-7.4": {
+   "tv_raw": 0.0898885428905487,
+   "kl_raw": 0.1277119368314743,
+   "tv_samp": 0.09248334914445877,
+   "top1": 0.905614972114563
+  },
+  "math_easyep_k48_qerrn-math-8.0": {
+   "tv_raw": 0.07853646576404572,
+   "kl_raw": 0.10259447246789932,
+   "tv_samp": 0.08020331710577011,
+   "top1": 0.9182966351509094
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "science_easyep_k64",
+  "model": "/dev/shm/easyep-9599097/science_easyep_k64",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 94.84457922668689,
+  "mean_tokens": 1705.1258529188779,
+  "truncated_frac": 0.001516300227445034,
+  "batch_gen_seconds": 2182.0248730182648,
+  "batch_output_tok_per_s": 2131.573318669987,
+  "batch_benches": [
+    "math500",
+    "gsm8k"
+  ]
+}

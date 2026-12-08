@@ -1,0 +1,15 @@
+{
+  "tag": "full_q3",
+  "model": "/dev/shm/easyep-9599056/full_q3",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 46.25,
+  "mean_tokens": 19304.041666666668,
+  "truncated_frac": 0.09166666666666666,
+  "batch_gen_seconds": 3261.994768857956,
+  "batch_output_tok_per_s": 1420.2873788243476,
+  "batch_benches": [
+    "hmmt25"
+  ]
+}

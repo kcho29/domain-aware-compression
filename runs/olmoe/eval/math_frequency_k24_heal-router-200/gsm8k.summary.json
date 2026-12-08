@@ -1,0 +1,16 @@
+{
+  "tag": "math_frequency_k24_heal-router-200",
+  "model": "/dev/shm/easyep_olmoe-9885131/math_frequency_k24_heal-router-200",
+  "bench": "gsm8k",
+  "n": 1,
+  "num_problems": 1319,
+  "pass@1": 7.12661106899166,
+  "mean_tokens": 340.275966641395,
+  "truncated_frac": 0.006823351023502654,
+  "batch_gen_seconds": 82.78103470802307,
+  "batch_output_tok_per_s": 9230.979084705004,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "tag": "full",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "bench": "hmmt25",
+  "n": 8,
+  "num_problems": 30,
+  "pass@1": 74.58333333333333,
+  "mean_tokens": 13894.133333333333,
+  "truncated_frac": 0.2125,
+  "batch_gen_seconds": 4435.893213510513,
+  "batch_output_tok_per_s": 1604.3125155323655,
+  "batch_benches": [
+    "aime24",
+    "aime25",
+    "hmmt25"
+  ]
+}

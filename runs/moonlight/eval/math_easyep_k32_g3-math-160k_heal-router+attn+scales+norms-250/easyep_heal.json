@@ -1,0 +1,322 @@
+{
+ "args": {
+  "student": "/dev/shm/easyep-moonlight-10017313/math_easyep_k32_g3-math-160k_heal-router+attn+scales+norms-250",
+  "teacher": "moonshotai/Moonlight-16B-A3B-Instruct",
+  "calib": [
+   "/oscar/scratch/$USER/easyep_moonlight/calib/math/gsm8k_train.jsonl"
+  ],
+  "loss": "kl",
+  "train": "router,attn,scales,norms",
+  "lora_rank": 16,
+  "steps": 250,
+  "lr": 0.0002,
+  "warmup": 10,
+  "weight_decay": 0.0,
+  "clip": 1.0,
+  "max_len": 4096,
+  "limit": null,
+  "val_frac": 0.2,
+  "eval_every": 25,
+  "train_eval_n": 32,
+  "chunk": 1024,
+  "log_every": 5,
+  "seed": 0,
+  "device": null,
+  "teacher_device": null,
+  "teacher_cache": "/oscar/scratch/$USER/easyep_moonlight/teacher/math__Moonlight-16B-A3B-Instruct.pt",
+  "dtype": "bfloat16",
+  "attn": "sdpa",
+  "out": "/dev/shm/easyep-moonlight-10017313/math_easyep_k32_g3-math-160k_heal-router+attn+scales+norms-250.healed"
+ },
+ "loss": "kl",
+ "groups": [
+  "router",
+  "attn",
+  "scales",
+  "norms"
+ ],
+ "n_params": 65152000,
+ "n_train": 160,
+ "n_val": 40,
+ "n_train_eval": 32,
+ "train_kl_before": 0.033044627575435054,
+ "train_kl_after": 0.015031491458071143,
+ "val_kl_before": 0.028655148021793836,
+ "val_kl_after": 0.023357203615398222,
+ "train_loss_before": 0.033044627575435054,
+ "train_loss_after": 0.015031491458071143,
+ "val_loss_before": 0.028655148021793836,
+ "val_loss_after": 0.023357203615398222,
+ "best_step": 225,
+ "steps": 250,
+ "n_changed_tensors": 2685,
+ "quantized_student": true,
+ "experts_off_quant_grid": false,
+ "router_diag": {
+  "before": {
+   "mean_norm_entropy": 0.4700207325868036,
+   "mean_max_load_ratio": 4.378990430272482,
+   "dead_expert_frac": 0.001201923076923077
+  },
+  "after": {
+   "mean_norm_entropy": 0.4713936354805862,
+   "mean_max_load_ratio": 4.298430281336264,
+   "dead_expert_frac": 0.001201923076923077,
+   "topk_overlap_before_after": 0.9146262132204496
+  },
+  "mean_weight_rel_delta": 0.02858766535035018,
+  "max_weight_rel_delta": 0.04444560314389205
+ },
+ "history": [
+  {
+   "step": 0,
+   "val_kl": 0.028655148021793836
+  },
+  {
+   "step": 5,
+   "train_kl_running": 0.03883487648434109
+  },
+  {
+   "step": 10,
+   "train_kl_running": 0.042162977369491664
+  },
+  {
+   "step": 15,
+   "train_kl_running": 0.0319305257947794
+  },
+  {
+   "step": 20,
+   "train_kl_running": 0.04124894013275971
+  },
+  {
+   "step": 25,
+   "train_kl_running": 0.031181062548613744
+  },
+  {
+   "step": 25,
+   "val_kl": 0.027302262656050395
+  },
+  {
+   "step": 30,
+   "train_kl_running": 0.030646513327408052
+  },
+  {
+   "step": 35,
+   "train_kl_running": 0.02977910173048667
+  },
+  {
+   "step": 40,
+   "train_kl_running": 0.020217131306143367
+  },
+  {
+   "step": 45,
+   "train_kl_running": 0.02590430910785669
+  },
+  {
+   "step": 50,
+   "train_kl_running": 0.03887063897083341
+  },
+  {
+   "step": 50,
+   "val_kl": 0.026294661764138146
+  },
+  {
+   "step": 55,
+   "train_kl_running": 0.03251039848498317
+  },
+  {
+   "step": 60,
+   "train_kl_running": 0.023830636888102913
+  },
+  {
+   "step": 65,
+   "train_kl_running": 0.022339339077425118
+  },
+  {
+   "step": 70,
+   "train_kl_running": 0.030357514715336195
+  },
+  {
+   "step": 75,
+   "train_kl_running": 0.025950246670686884
+  },
+  {
+   "step": 75,
+   "val_kl": 0.02617873438876558
+  },
+  {
+   "step": 80,
+   "train_kl_running": 0.02455418562953363
+  },
+  {
+   "step": 85,
+   "train_kl_running": 0.023673433768615294
+  },
+  {
+   "step": 90,
+   "train_kl_running": 0.03275246868932361
+  },
+  {
+   "step": 95,
+   "train_kl_running": 0.052261412403018966
+  },
+  {
+   "step": 100,
+   "train_kl_running": 0.02993517952162729
+  },
+  {
+   "step": 100,
+   "val_kl": 0.025672902820497907
+  },
+  {
+   "step": 105,
+   "train_kl_running": 0.03279847860556857
+  },
+  {
+   "step": 110,
+   "train_kl_running": 0.023174257182755998
+  },
+  {
+   "step": 115,
+   "train_kl_running": 0.017765231421499543
+  },
+  {
+   "step": 120,
+   "train_kl_running": 0.01897810839517665
+  },
+  {
+   "step": 125,
+   "train_kl_running": 0.043582908833359524
+  },
+  {
+   "step": 125,
+   "val_kl": 0.024791386289464
+  },
+  {
+   "step": 130,
+   "train_kl_running": 0.023173096273347533
+  },
+  {
+   "step": 135,
+   "train_kl_running": 0.02946139784420238
+  },
+  {
+   "step": 140,
+   "train_kl_running": 0.026155898209774132
+  },
+  {
+   "step": 145,
+   "train_kl_running": 0.02501806032372029
+  },
+  {
+   "step": 150,
+   "train_kl_running": 0.02654565051797248
+  },
+  {
+   "step": 150,
+   "val_kl": 0.024877735012956495
+  },
+  {
+   "step": 155,
+   "train_kl_running": 0.017877366844569857
+  },
+  {
+   "step": 160,
+   "train_kl_running": 0.027379536427996558
+  },
+  {
+   "step": 165,
+   "train_kl_running": 0.020321754864601544
+  },
+  {
+   "step": 170,
+   "train_kl_running": 0.013700932406695785
+  },
+  {
+   "step": 175,
+   "train_kl_running": 0.01813347853349717
+  },
+  {
+   "step": 175,
+   "val_kl": 0.024120404540612518
+  },
+  {
+   "step": 180,
+   "train_kl_running": 0.021006147905717046
+  },
+  {
+   "step": 185,
+   "train_kl_running": 0.01097249719986506
+  },
+  {
+   "step": 190,
+   "train_kl_running": 0.010827795169273772
+  },
+  {
+   "step": 195,
+   "train_kl_running": 0.02090764475441743
+  },
+  {
+   "step": 200,
+   "train_kl_running": 0.008439737014009324
+  },
+  {
+   "step": 200,
+   "val_kl": 0.02376090339929712
+  },
+  {
+   "step": 205,
+   "train_kl_running": 0.011420929773420909
+  },
+  {
+   "step": 210,
+   "train_kl_running": 0.01894835690174984
+  },
+  {
+   "step": 215,
+   "train_kl_running": 0.010672032072686822
+  },
+  {
+   "step": 220,
+   "train_kl_running": 0.008293353775849527
+  },
+  {
+   "step": 225,
+   "train_kl_running": 0.006994514684034272
+  },
+  {
+   "step": 225,
+   "val_kl": 0.023357203615398222
+  },
+  {
+   "step": 230,
+   "train_kl_running": 0.009696023939876312
+  },
+  {
+   "step": 235,
+   "train_kl_running": 0.006650456135395671
+  },
+  {
+   "step": 240,
+   "train_kl_running": 0.013798362947381612
+  },
+  {
+   "step": 245,
+   "train_kl_running": 0.011579192820049468
+  },
+  {
+   "step": 250,
+   "train_kl_running": 0.013872978587945303
+  },
+  {
+   "step": 250,
+   "val_kl": 0.023426793363235738
+  }
+ ],
+ "time_s": {
+  "load": 13.491093635559082,
+  "train": 426.3001194000244,
+  "save": 8.455358743667603,
+  "total": 464.15694284439087
+ }
+}

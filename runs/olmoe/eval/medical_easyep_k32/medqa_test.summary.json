@@ -1,0 +1,15 @@
+{
+  "tag": "medical_easyep_k32",
+  "model": "/dev/shm/easyep_olmoe-9885131/medical_easyep_k32",
+  "bench": "medqa_test",
+  "n": 1,
+  "num_problems": 1273,
+  "pass@1": 11.233307148468185,
+  "mean_tokens": 1316.381775333857,
+  "truncated_frac": 0.1335428122545169,
+  "batch_gen_seconds": 248.83179807662964,
+  "batch_output_tok_per_s": 6734.484953100483,
+  "batch_benches": [
+    "medqa_test"
+  ]
+}

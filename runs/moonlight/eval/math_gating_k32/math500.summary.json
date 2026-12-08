@@ -1,0 +1,16 @@
+{
+  "tag": "math_gating_k32",
+  "model": "/dev/shm/easyep-moonlight-10012156/math_gating_k32",
+  "bench": "math500",
+  "n": 1,
+  "num_problems": 500,
+  "pass@1": 57.8,
+  "mean_tokens": 736.274,
+  "truncated_frac": 0.052,
+  "batch_gen_seconds": 105.41724967956543,
+  "batch_output_tok_per_s": 7717.503562964836,
+  "batch_benches": [
+    "gsm8k",
+    "math500"
+  ]
+}
